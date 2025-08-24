@@ -1,0 +1,85 @@
+﻿<?xml version="1.0" encoding="UTF-8"?>
+<SpriteData>
+  <SpriteCategories>
+    <SpriteCategory>
+      <Name>ui_world_events_announcer_autumn</Name>
+      <AlwaysLoad />
+      <SpriteSheetCount>1</SpriteSheetCount>
+      <SpriteSheetSize ID="1" Width="128" Height="128" />
+    </SpriteCategory>
+    <SpriteCategory>
+      <Name>ui_world_events_announcer_spring</Name>
+      <AlwaysLoad />
+      <SpriteSheetCount>1</SpriteSheetCount>
+      <SpriteSheetSize ID="1" Width="128" Height="128" />
+    </SpriteCategory>
+    <SpriteCategory>
+      <Name>ui_world_events_announcer_summer</Name>
+      <AlwaysLoad />
+      <SpriteSheetCount>1</SpriteSheetCount>
+      <SpriteSheetSize ID="1" Width="128" Height="128" />
+    </SpriteCategory>
+    <SpriteCategory>
+      <Name>ui_world_events_announcer_winter</Name>
+      <AlwaysLoad />
+      <SpriteSheetCount>1</SpriteSheetCount>
+      <SpriteSheetSize ID="1" Width="128" Height="128" />
+    </SpriteCategory>
+  </SpriteCategories>
+  <SpriteParts>
+    <SpritePart>
+      <SheetID>1</SheetID>
+      <Name>custom_world_events_announcer_autumn_map_notification_sprite</Name>
+      <Width>75</Width>
+      <Height>75</Height>
+      <SheetX>4</SheetX>
+      <SheetY>4</SheetY>
+      <CategoryName>ui_world_events_announcer_autumn</CategoryName>
+    </SpritePart>
+    <SpritePart>
+      <SheetID>1</SheetID>
+      <Name>custom_world_events_announcer_spring_map_notification_sprite</Name>
+      <Width>75</Width>
+      <Height>75</Height>
+      <SheetX>4</SheetX>
+      <SheetY>4</SheetY>
+      <CategoryName>ui_world_events_announcer_spring</CategoryName>
+    </SpritePart>
+    <SpritePart>
+      <SheetID>1</SheetID>
+      <Name>custom_world_events_announcer_summer_map_notification_sprite</Name>
+      <Width>75</Width>
+      <Height>75</Height>
+      <SheetX>4</SheetX>
+      <SheetY>4</SheetY>
+      <CategoryName>ui_world_events_announcer_summer</CategoryName>
+    </SpritePart>
+    <SpritePart>
+      <SheetID>1</SheetID>
+      <Name>custom_world_events_announcer_winter_map_notification_sprite</Name>
+      <Width>75</Width>
+      <Height>75</Height>
+      <SheetX>4</SheetX>
+      <SheetY>4</SheetY>
+      <CategoryName>ui_world_events_announcer_winter</CategoryName>
+    </SpritePart>
+  </SpriteParts>
+  <Sprites>
+    <GenericSprite>
+      <Name>custom_world_events_announcer_autumn_map_notification_sprite</Name>
+      <SpritePartName>custom_world_events_announcer_autumn_map_notification_sprite</SpritePartName>
+    </GenericSprite>
+    <GenericSprite>
+      <Name>custom_world_events_announcer_spring_map_notification_sprite</Name>
+      <SpritePartName>custom_world_events_announcer_spring_map_notification_sprite</SpritePartName>
+    </GenericSprite>
+    <GenericSprite>
+      <Name>custom_world_events_announcer_summer_map_notification_sprite</Name>
+      <SpritePartName>custom_world_events_announcer_summer_map_notification_sprite</SpritePartName>
+    </GenericSprite>
+    <GenericSprite>
+      <Name>custom_world_events_announcer_winter_map_notification_sprite</Name>
+      <SpritePartName>custom_world_events_announcer_winter_map_notification_sprite</SpritePartName>
+    </GenericSprite>
+  </Sprites>
+</SpriteData>

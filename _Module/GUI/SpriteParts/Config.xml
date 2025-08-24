@@ -1,0 +1,14 @@
+﻿<Config>
+    <SpriteCategory Name="ui_world_events_announcer_autumn">
+        <AlwaysLoad/>
+    </SpriteCategory>
+    <SpriteCategory Name="ui_world_events_announcer_spring">
+        <AlwaysLoad/>
+    </SpriteCategory>
+    <SpriteCategory Name="ui_world_events_announcer_summer">
+        <AlwaysLoad/>
+    </SpriteCategory>
+    <SpriteCategory Name="ui_world_events_announcer_winter">
+        <AlwaysLoad/>
+    </SpriteCategory>
+</Config>

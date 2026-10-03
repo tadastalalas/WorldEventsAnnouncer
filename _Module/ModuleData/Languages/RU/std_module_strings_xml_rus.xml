@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Русский" />
+	</tags>
+	<strings>
+		<string id="WEA_mcm_name" text="Настройки World Events Announcer" />
+		<string id="WEA_mcm_group_main" text="Основные настройки" />
+		<string id="WEA_mcm_sound" text="Звук уведомления" />
+		<string id="WEA_mcm_sound_hint" text="Выберите звук для сезонного уведомления на карте. [По умолчанию: event:/ui/notification/quest_start]" />
+		<string id="WEA_mcm_group_sections" text="Разделы объявления" />
+		<string id="WEA_mcm_show_deaths" text="Показывать смерти" />
+		<string id="WEA_mcm_show_deaths_hint" text="Показывать раздел смертей в сезонном объявлении. [По умолчанию: включено]" />
+		<string id="WEA_mcm_show_marriages" text="Показывать браки" />
+		<string id="WEA_mcm_show_marriages_hint" text="Показывать раздел браков в сезонном объявлении. [По умолчанию: включено]" />
+		<string id="WEA_mcm_show_comeofage" text="Показывать совершеннолетие" />
+		<string id="WEA_mcm_show_comeofage_hint" text="Показывать раздел героев, достигших совершеннолетия, в сезонном объявлении. [По умолчанию: включено]" />
+		<string id="WEA_mcm_show_births" text="Показывать рождения" />
+		<string id="WEA_mcm_show_births_hint" text="Показывать раздел рождений в сезонном объявлении. [По умолчанию: включено]" />
+		<string id="WEA_mcm_show_wars" text="Показывать войны" />
+		<string id="WEA_mcm_show_wars_hint" text="Показывать раздел объявленных войн в сезонном объявлении. [По умолчанию: включено]" />
+		<string id="WEA_notif_spring" text="Весенние объявления!" />
+		<string id="WEA_notif_summer" text="Летние объявления!" />
+		<string id="WEA_notif_autumn" text="Осенние объявления!" />
+		<string id="WEA_notif_winter" text="Зимние объявления!" />
+		<string id="WEA_popup_title" text="Объявление: {SEASON}" />
+		<string id="WEA_season_spring" text="Весна" />
+		<string id="WEA_season_summer" text="Лето" />
+		<string id="WEA_season_autumn" text="Осень" />
+		<string id="WEA_season_winter" text="Зима" />
+		<string id="WEA_hdr_deaths" text="Умершие лорды: {COUNT}" />
+		<string id="WEA_hdr_deaths_n" text="Умершие лорды: {COUNT} (и {NOTABLES} именитых жителей)" />
+		<string id="WEA_hdr_marriages" text="Браки: {COUNT}" />
+		<string id="WEA_hdr_comeofage" text="Достигли совершеннолетия: {COUNT}" />
+		<string id="WEA_hdr_births" text="Родившиеся дети: {COUNT}" />
+		<string id="WEA_hdr_wars" text="Объявленные войны: {COUNT}" />
+		<string id="WEA_wed" text="вступает в брак с" />
+		<string id="WEA_born_one" text="родился 1 ребёнок" />
+		<string id="WEA_born_many" text="родилось детей: {COUNT}" />
+		<string id="WEA_declared_war" text="объявляет войну" />
+		<string id="WEA_quiet_season" text="В Кальрадии прошло спокойное время года. Ничего примечательного не произошло." />
+		<string id="WEA_unknown" text="Неизвестно" />
+		<string id="WEA_clanless" text="Без клана" />
+		<string id="WEA_clan_of_kingdom" text="{CLAN} из {KINGDOM}" />
+		<string id="WEA_cause_executed" text="казнён" />
+		<string id="WEA_cause_battle" text="пал в бою" />
+		<string id="WEA_cause_oldage" text="умер от старости" />
+		<string id="WEA_cause_labor" text="умерла при родах" />
+		<string id="WEA_cause_other" text="умер" />
+		<string id="WEA_close" text="Закрыть" />
+	</strings>
+</base>

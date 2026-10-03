@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="繁體中文" />
+	</tags>
+	<strings>
+		<string id="WEA_mcm_name" text="世界事件播報設定" />
+		<string id="WEA_mcm_group_main" text="主要設定" />
+		<string id="WEA_mcm_sound" text="彈窗通知音效" />
+		<string id="WEA_mcm_sound_hint" text="選擇季節地圖通知彈窗的音效。[預設: event:/ui/notification/quest_start]" />
+		<string id="WEA_mcm_group_sections" text="公告欄目" />
+		<string id="WEA_mcm_show_deaths" text="顯示死亡" />
+		<string id="WEA_mcm_show_deaths_hint" text="在季節公告中顯示死亡欄目。[預設: 啟用]" />
+		<string id="WEA_mcm_show_marriages" text="顯示婚姻" />
+		<string id="WEA_mcm_show_marriages_hint" text="在季節公告中顯示婚姻欄目。[預設: 啟用]" />
+		<string id="WEA_mcm_show_comeofage" text="顯示成年" />
+		<string id="WEA_mcm_show_comeofage_hint" text="在季節公告中顯示成年欄目。[預設: 啟用]" />
+		<string id="WEA_mcm_show_births" text="顯示出生" />
+		<string id="WEA_mcm_show_births_hint" text="在季節公告中顯示出生欄目。[預設: 啟用]" />
+		<string id="WEA_mcm_show_wars" text="顯示戰爭" />
+		<string id="WEA_mcm_show_wars_hint" text="在季節公告中顯示宣戰欄目。[預設: 啟用]" />
+		<string id="WEA_notif_spring" text="春季公告！" />
+		<string id="WEA_notif_summer" text="夏季公告！" />
+		<string id="WEA_notif_autumn" text="秋季公告！" />
+		<string id="WEA_notif_winter" text="冬季公告！" />
+		<string id="WEA_popup_title" text="{SEASON}公告" />
+		<string id="WEA_season_spring" text="春季" />
+		<string id="WEA_season_summer" text="夏季" />
+		<string id="WEA_season_autumn" text="秋季" />
+		<string id="WEA_season_winter" text="冬季" />
+		<string id="WEA_hdr_deaths" text="領主死亡: {COUNT}" />
+		<string id="WEA_hdr_deaths_n" text="領主死亡: {COUNT}（另有{NOTABLES}位名流）" />
+		<string id="WEA_hdr_marriages" text="婚姻: {COUNT}" />
+		<string id="WEA_hdr_comeofage" text="成年: {COUNT}" />
+		<string id="WEA_hdr_births" text="新生兒: {COUNT}" />
+		<string id="WEA_hdr_wars" text="宣戰: {COUNT}" />
+		<string id="WEA_wed" text="迎娶" />
+		<string id="WEA_born_one" text="1名孩子出生" />
+		<string id="WEA_born_many" text="{COUNT}名孩子出生" />
+		<string id="WEA_declared_war" text="宣戰" />
+		<string id="WEA_quiet_season" text="卡拉迪亞度過了一個平靜的季節，沒有值得記錄的事件。" />
+		<string id="WEA_unknown" text="未知" />
+		<string id="WEA_clanless" text="無家族" />
+		<string id="WEA_clan_of_kingdom" text="{KINGDOM}的{CLAN}" />
+		<string id="WEA_cause_executed" text="被處決" />
+		<string id="WEA_cause_battle" text="戰死沙場" />
+		<string id="WEA_cause_oldage" text="壽終正寢" />
+		<string id="WEA_cause_labor" text="死於難產" />
+		<string id="WEA_cause_other" text="去世" />
+		<string id="WEA_close" text="關閉" />
+	</strings>
+</base>

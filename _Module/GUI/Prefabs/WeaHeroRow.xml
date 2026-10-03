@@ -1,0 +1,48 @@
+<Prefab>
+    <Window>
+        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+            <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="8" MarginRight="8" MarginTop="3" MarginBottom="3" IsVisible="@IsPlayerRow" Sprite="BlankWhiteSquare_9" Color="#D4AF37FF" AlphaFactor="0.12" />
+                
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="4" SuggestedHeight="52" HorizontalAlignment="Left" VerticalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="@AccentColor" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="4" SuggestedHeight="52" HorizontalAlignment="Right" VerticalAlignment="Center" IsVisible="@HasPortraitB" Sprite="BlankWhiteSquare_9" Color="@AccentColorB" />
+
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="64" SuggestedHeight="50" HorizontalAlignment="Left" VerticalAlignment="Center" MarginLeft="14" IsVisible="@HasPortraitA">
+                    <Children>
+                        <ButtonWidget DataSource="{PortraitA}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotPassEventsToChildren="true" Command.Click="ExecuteLink" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint">
+                            <Children>
+                                <ImageIdentifierWidget DataSource="{ImageIdentifier}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" />
+                            </Children>
+                        </ButtonWidget>
+                    </Children>
+                </Widget>
+
+                <ListPanel WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="186" HorizontalAlignment="Left" VerticalAlignment="Center" MarginLeft="92" StackLayout.LayoutMethod="VerticalBottomToTop">
+                    <Children>
+                        <RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Brush="Clan.Leader.Text" Brush.FontSize="18" Text="@TextA" />
+                        <RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Brush="Clan.Leader.Text" Brush.FontSize="14" Brush.FontColor="#AAAAAAFF" Text="@TextASub" />
+                    </Children>
+                </ListPanel>
+
+                <RichTextWidget WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="130" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Popup.Description.Text" Brush.FontSize="16" Brush.TextHorizontalAlignment="Center" Text="@TextCenter" />
+
+                <ListPanel WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="186" HorizontalAlignment="Right" VerticalAlignment="Center" MarginRight="92" IsVisible="@HasPortraitB" StackLayout.LayoutMethod="VerticalBottomToTop">
+                    <Children>
+                        <RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Brush="Clan.Leader.Text" Brush.FontSize="18" Brush.TextHorizontalAlignment="Right" Text="@TextB" />
+                        <RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Brush="Clan.Leader.Text" Brush.FontSize="14" Brush.FontColor="#AAAAAAFF" Brush.TextHorizontalAlignment="Right" Text="@TextBSub" />
+                    </Children>
+                </ListPanel>
+
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="64" SuggestedHeight="50" HorizontalAlignment="Right" VerticalAlignment="Center" MarginRight="14" IsVisible="@HasPortraitB">
+                    <Children>
+                        <ButtonWidget DataSource="{PortraitB}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" DoNotPassEventsToChildren="true" Command.Click="ExecuteLink" Command.HoverBegin="ExecuteBeginHint" Command.HoverEnd="ExecuteEndHint">
+                            <Children>
+                                <ImageIdentifierWidget DataSource="{ImageIdentifier}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" />
+                            </Children>
+                        </ButtonWidget>
+                    </Children>
+                </Widget>
+            </Children>
+        </Widget>
+    </Window>
+</Prefab>

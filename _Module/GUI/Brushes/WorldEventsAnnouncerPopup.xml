@@ -1,0 +1,21 @@
+﻿<Brushes>
+    <Brush Name="WEA.Popup.Scrollbar.Handle">
+        <Layers>
+            <BrushLayer Name="Default" Sprite="BlankWhiteSquare_9" Color="#8A7248FF" />
+        </Layers>
+        <Styles>
+            <Style Name="Default">
+                <BrushLayer Name="Default" Color="#8A7248FF" />
+            </Style>
+            <Style Name="Hovered">
+                <BrushLayer Name="Default" Color="#B39664FF" />
+            </Style>
+            <Style Name="Pressed">
+                <BrushLayer Name="Default" Color="#6E5B3AFF" />
+            </Style>
+            <Style Name="Disabled">
+                <BrushLayer Name="Default" Color="#8A7248FF" AlphaFactor="0.5" />
+            </Style>
+        </Styles>
+    </Brush>
+</Brushes>

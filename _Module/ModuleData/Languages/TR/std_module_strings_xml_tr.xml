@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Türkçe" />
+	</tags>
+	<strings>
+		<string id="WEA_mcm_name" text="World Events Announcer Ayarları" />
+		<string id="WEA_mcm_group_main" text="Ana Ayarlar" />
+		<string id="WEA_mcm_sound" text="Açılır Bildirim Sesi" />
+		<string id="WEA_mcm_sound_hint" text="Mevsimsel harita bildirimi için çalınacak sesi seçin. [Varsayılan: event:/ui/notification/quest_start]" />
+		<string id="WEA_mcm_group_sections" text="Duyuru Bölümleri" />
+		<string id="WEA_mcm_show_deaths" text="Ölümleri Göster" />
+		<string id="WEA_mcm_show_deaths_hint" text="Mevsimsel duyuruda ölümler bölümünü gösterir. [Varsayılan: açık]" />
+		<string id="WEA_mcm_show_marriages" text="Evlilikleri Göster" />
+		<string id="WEA_mcm_show_marriages_hint" text="Mevsimsel duyuruda evlilikler bölümünü gösterir. [Varsayılan: açık]" />
+		<string id="WEA_mcm_show_comeofage" text="Reşit Olanları Göster" />
+		<string id="WEA_mcm_show_comeofage_hint" text="Mevsimsel duyuruda reşit olan kahramanlar bölümünü gösterir. [Varsayılan: açık]" />
+		<string id="WEA_mcm_show_births" text="Doğumları Göster" />
+		<string id="WEA_mcm_show_births_hint" text="Mevsimsel duyuruda doğumlar bölümünü gösterir. [Varsayılan: açık]" />
+		<string id="WEA_mcm_show_wars" text="Savaşları Göster" />
+		<string id="WEA_mcm_show_wars_hint" text="Mevsimsel duyuruda savaş ilanları bölümünü gösterir. [Varsayılan: açık]" />
+		<string id="WEA_notif_spring" text="İlkbahar Duyuruları!" />
+		<string id="WEA_notif_summer" text="Yaz Duyuruları!" />
+		<string id="WEA_notif_autumn" text="Sonbahar Duyuruları!" />
+		<string id="WEA_notif_winter" text="Kış Duyuruları!" />
+		<string id="WEA_popup_title" text="{SEASON} Duyurusu" />
+		<string id="WEA_season_spring" text="İlkbahar" />
+		<string id="WEA_season_summer" text="Yaz" />
+		<string id="WEA_season_autumn" text="Sonbahar" />
+		<string id="WEA_season_winter" text="Kış" />
+		<string id="WEA_hdr_deaths" text="Ölen lordlar: {COUNT}" />
+		<string id="WEA_hdr_deaths_n" text="Ölen lordlar: {COUNT} (ve {NOTABLES} eşraf)" />
+		<string id="WEA_hdr_marriages" text="Evlilikler: {COUNT}" />
+		<string id="WEA_hdr_comeofage" text="Reşit olanlar: {COUNT}" />
+		<string id="WEA_hdr_births" text="Doğan çocuklar: {COUNT}" />
+		<string id="WEA_hdr_wars" text="İlan edilen savaşlar: {COUNT}" />
+		<string id="WEA_wed" text="şununla evlendi:" />
+		<string id="WEA_born_one" text="1 çocuk doğdu" />
+		<string id="WEA_born_many" text="{COUNT} çocuk doğdu" />
+		<string id="WEA_declared_war" text="şuna savaş ilan etti:" />
+		<string id="WEA_quiet_season" text="Kalradya'da sakin bir mevsim geçti. Kayda değer bir şey olmadı." />
+		<string id="WEA_unknown" text="Bilinmiyor" />
+		<string id="WEA_clanless" text="Klansız" />
+		<string id="WEA_clan_of_kingdom" text="{CLAN} ({KINGDOM})" />
+		<string id="WEA_cause_executed" text="idam edildi" />
+		<string id="WEA_cause_battle" text="savaşta öldü" />
+		<string id="WEA_cause_oldage" text="yaşlılıktan öldü" />
+		<string id="WEA_cause_labor" text="doğum sırasında öldü" />
+		<string id="WEA_cause_other" text="öldü" />
+		<string id="WEA_close" text="Kapat" />
+	</strings>
+</base>

@@ -1,0 +1,76 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="English" />
+	</tags>
+	<strings>
+		<string id="WEA_mcm_name" text="World Events Announcer Settings" />
+		<string id="WEA_mcm_group_main" text="Main Settings" />
+		<string id="WEA_mcm_sound" text="Popup Notification Sound" />
+		<string id="WEA_mcm_sound_hint" text="Select the sound to play for seasonal map notification popup. [Default: event:/ui/notification/quest_start]" />
+		<string id="WEA_mcm_group_sections" text="Announcement Sections" />
+		<string id="WEA_mcm_show_deaths" text="Show Deaths" />
+		<string id="WEA_mcm_show_deaths_hint" text="Show the deaths section in the seasonal announcement. [Default: enabled]" />
+		<string id="WEA_mcm_show_marriages" text="Show Marriages" />
+		<string id="WEA_mcm_show_marriages_hint" text="Show the marriages section in the seasonal announcement. [Default: enabled]" />
+		<string id="WEA_mcm_show_comeofage" text="Show Came Of Age" />
+		<string id="WEA_mcm_show_comeofage_hint" text="Show the came-of-age section in the seasonal announcement. [Default: enabled]" />
+		<string id="WEA_mcm_show_births" text="Show Births" />
+		<string id="WEA_mcm_show_births_hint" text="Show the births section in the seasonal announcement. [Default: enabled]" />
+		<string id="WEA_mcm_show_wars" text="Show Wars" />
+		<string id="WEA_mcm_show_wars_hint" text="Show the wars section in the seasonal announcement. [Default: enabled]" />
+		<string id="WEA_notif_spring" text="Spring Announcements!" />
+		<string id="WEA_notif_summer" text="Summer Announcements!" />
+		<string id="WEA_notif_autumn" text="Autumn Announcements!" />
+		<string id="WEA_notif_winter" text="Winter Announcements!" />
+		<string id="WEA_popup_title" text="{SEASON} Announcement" />
+		<string id="WEA_season_spring" text="Spring" />
+		<string id="WEA_season_summer" text="Summer" />
+		<string id="WEA_season_autumn" text="Autumn" />
+		<string id="WEA_season_winter" text="Winter" />
+		<string id="WEA_hdr_deaths" text="Lords died: {COUNT}" />
+		<string id="WEA_hdr_deaths_n" text="Lords died: {COUNT} (and {NOTABLES} notables)" />
+		<string id="WEA_hdr_marriages" text="Marriages: {COUNT}" />
+		<string id="WEA_hdr_comeofage" text="Came of age: {COUNT}" />
+		<string id="WEA_hdr_births" text="Children born: {COUNT}" />
+		<string id="WEA_hdr_wars" text="Wars declared: {COUNT}" />
+		<string id="WEA_wed" text="wed" />
+		<string id="WEA_born_one" text="1 child born" />
+		<string id="WEA_born_many" text="{COUNT} children born" />
+		<string id="WEA_declared_war" text="declared war on" />
+		<string id="WEA_quiet_season" text="A quiet season passed in Calradia. Nothing noteworthy was recorded." />
+		<string id="WEA_unknown" text="Unknown" />
+		<string id="WEA_clanless" text="Clanless" />
+		<string id="WEA_clan_of_kingdom" text="{CLAN} of {KINGDOM}" />
+		<string id="WEA_cause_executed" text="executed" />
+		<string id="WEA_cause_battle" text="fell in battle" />
+		<string id="WEA_cause_oldage" text="died of old age" />
+		<string id="WEA_cause_labor" text="died in childbirth" />
+		<string id="WEA_cause_other" text="died" />
+		<string id="WEA_close" text="Close" />
+		<string id="WEA_mcm_hide_minor_wars" text="Hide Minor Faction Wars" />
+		<string id="WEA_mcm_hide_minor_wars_hint" text="Hide war and peace rows involving rebel clans or minor factions. [Default: enabled]" />
+		<string id="WEA_mcm_show_peace" text="Show Peace Treaties" />
+		<string id="WEA_mcm_show_peace_hint" text="Show the peace treaties section in the seasonal announcement. [Default: enabled]" />
+		<string id="WEA_mcm_show_defections" text="Show Allegiance Changes" />
+		<string id="WEA_mcm_show_defections_hint" text="Show clans that joined, left, defected or rebelled. [Default: enabled]" />
+		<string id="WEA_mcm_show_kingdoms" text="Show Kingdoms Founded/Destroyed" />
+		<string id="WEA_mcm_show_kingdoms_hint" text="Show kingdoms that were founded or destroyed. [Default: enabled]" />
+		<string id="WEA_popup_subtitle" text="Year {YEAR}, end of {SEASON}" />
+		<string id="WEA_hdr_peace" text="Peace treaties: {COUNT}" />
+		<string id="WEA_hdr_defections" text="Clans changed allegiance: {COUNT}" />
+		<string id="WEA_hdr_kingdoms" text="Kingdoms risen and fallen: {COUNT}" />
+		<string id="WEA_cause_executed_by" text="executed by" />
+		<string id="WEA_gave_birth" text="gave birth" />
+		<string id="WEA_gave_birth_many" text="gave birth to {COUNT} children" />
+		<string id="WEA_made_peace" text="made peace with" />
+		<string id="WEA_defected_to" text="defected to" />
+		<string id="WEA_joined" text="joined" />
+		<string id="WEA_left" text="left" />
+		<string id="WEA_rebelled" text="rebelled against" />
+		<string id="WEA_formerly_of" text="formerly of {KINGDOM}" />
+		<string id="WEA_kingdom_created" text="was founded" />
+		<string id="WEA_kingdom_destroyed" text="was destroyed" />
+		<string id="WEA_ruled_by" text="ruled by {NAME}" />
+	</strings>
+</base>

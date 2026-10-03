@@ -1,61 +1,210 @@
 ﻿<Prefab>
-<Constants>
-		<Constant Name="Popup.CloseButton.Width" BrushLayer="Default" BrushName="Popup.CloseButton" BrushValueType="Width" />
-		<Constant Name="Popup.CloseButton.Height" BrushLayer="Default" BrushName="Popup.CloseButton" BrushValueType="Height" />
-</Constants>
-<Window>
-    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#00000000">
-        <Children>
-            <!--Background-->
-            <DimensionSyncWidget Id="SingleQueryPopupParent" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="500" SuggestedHeight="670" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="-20" DimensionToSync="Vertical">
-                <Children>
-                    <!-- background -->
-                    <DimensionSyncWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" SuggestedWidth="500" ClipContents="true" DimensionToSync="Vertical">
-                        <Children>
-                            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" SuggestedWidth="500" SuggestedHeight="670" HorizontalAlignment="Center" VerticalAlignment="Top" Sprite="StdAssets\Popup\canvas" />
+    <Constants>
+    </Constants>
+    <Window>
+        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="BlankWhiteSquare_9" Color="#00000088" IsVisible="@IsPopupVisible">
+            <Children>
 
-                            <!-- text with big font -->
-                            <!-- <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="-230" Text="@PopupBigText" /> -->
+                <DimensionSyncWidget Id="SingleQueryPopupParent" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="810" SuggestedHeight="800" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="-10" DimensionToSync="Vertical">
+                    <Children>
 
-                            <!-- text with several lines -->
-                            <!-- <RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" PositionYOffset="60" MarginLeft="50" MarginRight="50" MarginTop="20" MarginBottom="20" Brush="Popup.Description.Text" MaxHeight="480" MinHeight="10" Text="@PopupMultiText" /> -->
+                        <DimensionSyncWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" SuggestedWidth="810" ClipContents="true" DimensionToSync="Vertical">
+                            <Children>
+                                <!-- canvas background -->
+                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" SuggestedWidth="810" SuggestedHeight="800" HorizontalAlignment="Center" VerticalAlignment="Top" Sprite="StdAssets\Popup\canvas" />
 
-                            <!-- text with small font -->
-                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="450" SuggestedHeight="10" HorizontalAlignment="Center" VerticalAlignment="Center" PositionXOffset="0" PositionYOffset="-265" Sprite="SPGeneral\TownManagement\horizontal_divider" />
-                            <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="-30" Brush="Popup.Description.Text" Text="@PopupMainText" />
-                            <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="450" SuggestedHeight="10" HorizontalAlignment="Center" VerticalAlignment="Center" PositionXOffset="0" PositionYOffset="265" Sprite="SPGeneral\TownManagement\horizontal_divider" />
+                                <!-- top / bottom dividers -->
+                                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="700" SuggestedHeight="10" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="-322" Sprite="SPGeneral\TownManagement\horizontal_divider" />
+                                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="700" SuggestedHeight="10" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="360" Sprite="SPGeneral\TownManagement\horizontal_divider" />
 
-                            <!-- text on image
-                            <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="150" Text="@PopupImageText" />-->
+                                <!-- scrollable events area -->
+                                <RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" VerticalAlignment="Top" MarginTop="86" IsVisible="@HasSubtitle" Brush="Popup.Description.Text" Brush.FontSize="17" Brush.FontColor="#C8B88AFF" Brush.TextHorizontalAlignment="Center" Text="@PopupSubtitle" />
+                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="640" VerticalAlignment="Top" MarginTop="112" MarginLeft="45" MarginRight="35">
+                                    <Children>
+                                        <ScrollablePanel WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" AutoHideScrollBars="true" ClipRect="EventsClipRect" InnerPanel="EventsClipRect\EventsInnerPanel" VerticalScrollbar="..\TextScrollbar" MouseScrollAxis="Vertical" OnlyAcceptScrollEventIfCanScroll="true">
+                                            <Children>
+                                                <Widget Id="EventsClipRect" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" ClipContents="true">
+                                                    <Children>
+                                                        <RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginTop="60" IsVisible="@IsQuietSeason" Brush="Popup.Description.Text" Brush.FontSize="22" Brush.TextHorizontalAlignment="Center" Text="@QuietSeasonText" />
+                                                        <ListPanel Id="EventsInnerPanel" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" MarginRight="25" StackLayout.LayoutMethod="VerticalTopToBottom">
+                                                            <Children>
 
-                            <!-- gradient from bottom to the top -->
-                            <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="StdAssets\Popup\canvas_gradient" IsEnabled="false" />
+                                                                <!-- ===== Deaths ===== -->
+                                                                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" IsVisible="@HasDeaths" StackLayout.LayoutMethod="VerticalTopToBottom">
+                                                                    <Children>
+                                                                        <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" MarginTop="15" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                                                            <Children>
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" HorizontalFlip="true" />
+                                                                                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="15" MarginRight="15" Brush="CharacterDeveloper.RightPanel.Title.Text" Brush.FontSize="24" Text="@DeathsHeaderText" />
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" />
+                                                                            </Children>
+                                                                        </ListPanel>
+                                                                        <GridWidget DataSource="{DeathRows}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" DefaultCellWidth="690" DefaultCellHeight="72" ColumnCount="1" LayoutImp.HorizontalLayoutMethod="LeftToRight">
+                                                                            <ItemTemplate>
+                                                                                <WeaHeroRow />
+                                                                            </ItemTemplate>
+                                                                        </GridWidget>
+                                                                    </Children>
+                                                                </ListPanel>
 
-                            <!--Close Button-->
-                            <ListPanel WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" MarginTop="610">
-                                <Children>
-                                    <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedHeight="48" SuggestedWidth="240" HorizontalAlignment="Center" VerticalAlignment="Bottom" Brush="ButtonBrush1" Command.Click="Close" IsEnabled="true">
-                                        <Children>
-                                            <RichTextWidget DoNotAcceptEvents="true" WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="OverlayPopup.ButtonText" Brush.FontSize="20" Text="Close" />
-                                        </Children>
-                                    </ButtonWidget>
-                                </Children>
-                            </ListPanel>
-                        </Children>
-                    </DimensionSyncWidget>
+                                                                <!-- ===== Marriages ===== -->
+                                                                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" IsVisible="@HasMarriages" StackLayout.LayoutMethod="VerticalTopToBottom">
+                                                                    <Children>
+                                                                        <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" MarginTop="15" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                                                            <Children>
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" HorizontalFlip="true" />
+                                                                                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="15" MarginRight="15" Brush="CharacterDeveloper.RightPanel.Title.Text" Brush.FontSize="24" Text="@MarriagesHeaderText" />
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" />
+                                                                            </Children>
+                                                                        </ListPanel>
+                                                                        <GridWidget DataSource="{MarriageRows}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" DefaultCellWidth="690" DefaultCellHeight="72" ColumnCount="1" LayoutImp.HorizontalLayoutMethod="LeftToRight">
+                                                                            <ItemTemplate>
+                                                                                <WeaHeroRow />
+                                                                            </ItemTemplate>
+                                                                        </GridWidget>
+                                                                    </Children>
+                                                                </ListPanel>
 
-                    <!-- frame -->
-                    <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="frame_9" ExtendLeft="18" ExtendTop="18" ExtendRight="18" ExtendBottom="18" IsEnabled="false" />
+                                                                <!-- ===== Came of age ===== -->
+                                                                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" IsVisible="@HasComeOfAge" StackLayout.LayoutMethod="VerticalTopToBottom">
+                                                                    <Children>
+                                                                        <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" MarginTop="15" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                                                            <Children>
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" HorizontalFlip="true" />
+                                                                                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="15" MarginRight="15" Brush="CharacterDeveloper.RightPanel.Title.Text" Brush.FontSize="24" Text="@ComeOfAgeHeaderText" />
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" />
+                                                                            </Children>
+                                                                        </ListPanel>
+                                                                        <GridWidget DataSource="{ComeOfAgeRows}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" DefaultCellWidth="690" DefaultCellHeight="72" ColumnCount="1" LayoutImp.HorizontalLayoutMethod="LeftToRight">
+                                                                            <ItemTemplate>
+                                                                                <WeaHeroRow />
+                                                                            </ItemTemplate>
+                                                                        </GridWidget>
+                                                                    </Children>
+                                                                </ListPanel>
 
-                    <!--title -->
-                    <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="590" SuggestedHeight="125" HorizontalAlignment="Center" VerticalAlignment="Top" PositionXOffset="6" PositionYOffset="-28" Sprite="StdAssets\tabbar_popup" IsDisabled="true">
-                        <Children>
-                            <RichTextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="-16" Brush="Recruitment.Popup.Title.Text" Brush.FontSize="34" IsDisabled="true" Text="@PopupTitle" />
-                        </Children>
-                    </Widget>
-                </Children>
-            </DimensionSyncWidget>
-        </Children>
-    </Widget>
-</Window>
+                                                                <!-- ===== Births ===== -->
+                                                                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" IsVisible="@HasBirths" StackLayout.LayoutMethod="VerticalTopToBottom">
+                                                                    <Children>
+                                                                        <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" MarginTop="15" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                                                            <Children>
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" HorizontalFlip="true" />
+                                                                                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="15" MarginRight="15" Brush="CharacterDeveloper.RightPanel.Title.Text" Brush.FontSize="24" Text="@BirthsHeaderText" />
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" />
+                                                                            </Children>
+                                                                        </ListPanel>
+                                                                        <GridWidget DataSource="{BirthRows}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" DefaultCellWidth="690" DefaultCellHeight="72" ColumnCount="1" LayoutImp.HorizontalLayoutMethod="LeftToRight">
+                                                                            <ItemTemplate>
+                                                                                <WeaHeroRow />
+                                                                            </ItemTemplate>
+                                                                        </GridWidget>
+                                                                    </Children>
+                                                                </ListPanel>
+
+                                                                <!-- ===== Wars ===== -->
+                                                                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" IsVisible="@HasWars" StackLayout.LayoutMethod="VerticalTopToBottom">
+                                                                    <Children>
+                                                                        <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" MarginTop="15" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                                                            <Children>
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" HorizontalFlip="true" />
+                                                                                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="15" MarginRight="15" Brush="CharacterDeveloper.RightPanel.Title.Text" Brush.FontSize="24" Text="@WarsHeaderText" />
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" />
+                                                                            </Children>
+                                                                        </ListPanel>
+                                                                        <GridWidget DataSource="{WarRows}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" DefaultCellWidth="690" DefaultCellHeight="86" ColumnCount="1" LayoutImp.HorizontalLayoutMethod="LeftToRight">
+                                                                            <ItemTemplate>
+                                                                                <WeaFactionRow />
+                                                                            </ItemTemplate>
+                                                                        </GridWidget>
+                                                                    </Children>
+                                                                </ListPanel>
+
+                                                                <!-- ===== Peace treaties ===== -->
+                                                                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" IsVisible="@HasPeace" StackLayout.LayoutMethod="VerticalTopToBottom">
+                                                                    <Children>
+                                                                        <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" MarginTop="15" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                                                            <Children>
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" HorizontalFlip="true" />
+                                                                                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="15" MarginRight="15" Brush="CharacterDeveloper.RightPanel.Title.Text" Brush.FontSize="24" Text="@PeaceHeaderText" />
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" />
+                                                                            </Children>
+                                                                        </ListPanel>
+                                                                        <GridWidget DataSource="{PeaceRows}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" DefaultCellWidth="690" DefaultCellHeight="86" ColumnCount="1" LayoutImp.HorizontalLayoutMethod="LeftToRight">
+                                                                            <ItemTemplate>
+                                                                                <WeaFactionRow />
+                                                                            </ItemTemplate>
+                                                                        </GridWidget>
+                                                                    </Children>
+                                                                </ListPanel>
+
+                                                                <!-- ===== Allegiance changes ===== -->
+                                                                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" IsVisible="@HasDefections" StackLayout.LayoutMethod="VerticalTopToBottom">
+                                                                    <Children>
+                                                                        <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" MarginTop="15" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                                                            <Children>
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" HorizontalFlip="true" />
+                                                                                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="15" MarginRight="15" Brush="CharacterDeveloper.RightPanel.Title.Text" Brush.FontSize="24" Text="@DefectionsHeaderText" />
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" />
+                                                                            </Children>
+                                                                        </ListPanel>
+                                                                        <GridWidget DataSource="{DefectionRows}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" DefaultCellWidth="690" DefaultCellHeight="86" ColumnCount="1" LayoutImp.HorizontalLayoutMethod="LeftToRight">
+                                                                            <ItemTemplate>
+                                                                                <WeaFactionRow />
+                                                                            </ItemTemplate>
+                                                                        </GridWidget>
+                                                                    </Children>
+                                                                </ListPanel>
+
+                                                                <!-- ===== Kingdoms founded / destroyed ===== -->
+                                                                <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" IsVisible="@HasKingdoms" StackLayout.LayoutMethod="VerticalTopToBottom">
+                                                                    <Children>
+                                                                        <ListPanel WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="40" MarginTop="15" StackLayout.LayoutMethod="HorizontalLeftToRight">
+                                                                            <Children>
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" HorizontalFlip="true" />
+                                                                                <TextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" VerticalAlignment="Center" MarginLeft="15" MarginRight="15" Brush="CharacterDeveloper.RightPanel.Title.Text" Brush.FontSize="24" Text="@KingdomsHeaderText" />
+                                                                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="Fixed" SuggestedHeight="2" VerticalAlignment="Center" Sprite="SPGeneral\SPOptions\options_divider_flat" />
+                                                                            </Children>
+                                                                        </ListPanel>
+                                                                        <GridWidget DataSource="{KingdomRows}" WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" DefaultCellWidth="690" DefaultCellHeight="86" ColumnCount="1" LayoutImp.HorizontalLayoutMethod="LeftToRight">
+                                                                            <ItemTemplate>
+                                                                                <WeaFactionRow />
+                                                                            </ItemTemplate>
+                                                                        </GridWidget>
+                                                                    </Children>
+                                                                </ListPanel>
+
+                                                            </Children>
+                                                        </ListPanel>
+                                                    </Children>
+                                                </Widget>
+                                            </Children>
+                                        </ScrollablePanel>
+                                        <ScrollbarWidget Id="TextScrollbar" WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="8" MarginTop="5" MarginBottom="5" HorizontalAlignment="Right" AlignmentAxis="Vertical" Handle="TextScrollbarHandle" MinValue="0" MaxValue="100" UpdateChildrenStates="true">
+                                            <Children>
+                                                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="StretchToParent" SuggestedWidth="4" HorizontalAlignment="Center" DoNotAcceptEvents="true" Sprite="BlankWhiteSquare_9" Color="#000000FF" AlphaFactor="0.2" />
+                                                <ImageWidget Id="TextScrollbarHandle" WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="8" MinHeight="40" HorizontalAlignment="Center" Brush="WEA.Popup.Scrollbar.Handle" />
+                                            </Children>
+                                        </ScrollbarWidget>
+                                    </Children>
+                                </Widget>
+
+                                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="StdAssets\Popup\canvas_gradient" IsEnabled="false" />
+                                
+                            </Children>
+                        </DimensionSyncWidget>
+
+                        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Sprite="frame_9" ExtendLeft="18" ExtendTop="18" ExtendRight="18" ExtendBottom="18" IsEnabled="false" />
+                        <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="40" SuggestedHeight="40" HorizontalAlignment="Right" VerticalAlignment="Top" MarginRight="14" MarginTop="14" Brush="CloseButton.Flat" Command.Click="Close" />
+
+                        <!-- title + date line -->
+                        <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="590" SuggestedHeight="125" HorizontalAlignment="Center" VerticalAlignment="Top" PositionXOffset="6" PositionYOffset="-28" Sprite="StdAssets\tabbar_popup" IsDisabled="true">
+                            <Children>
+                                <RichTextWidget WidthSizePolicy="CoverChildren" HeightSizePolicy="CoverChildren" HorizontalAlignment="Center" VerticalAlignment="Center" PositionYOffset="-16" Brush="Recruitment.Popup.Title.Text" Brush.FontSize="34" IsDisabled="true" Text="@PopupTitle" />
+                            </Children>
+                        </Widget>
+                    </Children>
+                </DimensionSyncWidget>
+            </Children>
+        </Widget>
+    </Window>
 </Prefab>

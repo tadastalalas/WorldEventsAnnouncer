@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="Português (BR)" />
+	</tags>
+	<strings>
+		<string id="WEA_mcm_name" text="Configurações do World Events Announcer" />
+		<string id="WEA_mcm_group_main" text="Configurações principais" />
+		<string id="WEA_mcm_sound" text="Som de notificação do popup" />
+		<string id="WEA_mcm_sound_hint" text="Seleciona o som da notificação sazonal no mapa. [Padrão: event:/ui/notification/quest_start]" />
+		<string id="WEA_mcm_group_sections" text="Seções do anúncio" />
+		<string id="WEA_mcm_show_deaths" text="Mostrar mortes" />
+		<string id="WEA_mcm_show_deaths_hint" text="Mostra a seção de mortes no anúncio sazonal. [Padrão: ativado]" />
+		<string id="WEA_mcm_show_marriages" text="Mostrar casamentos" />
+		<string id="WEA_mcm_show_marriages_hint" text="Mostra a seção de casamentos no anúncio sazonal. [Padrão: ativado]" />
+		<string id="WEA_mcm_show_comeofage" text="Mostrar maioridade" />
+		<string id="WEA_mcm_show_comeofage_hint" text="Mostra a seção de heróis que atingiram a maioridade no anúncio sazonal. [Padrão: ativado]" />
+		<string id="WEA_mcm_show_births" text="Mostrar nascimentos" />
+		<string id="WEA_mcm_show_births_hint" text="Mostra a seção de nascimentos no anúncio sazonal. [Padrão: ativado]" />
+		<string id="WEA_mcm_show_wars" text="Mostrar guerras" />
+		<string id="WEA_mcm_show_wars_hint" text="Mostra a seção de declarações de guerra no anúncio sazonal. [Padrão: ativado]" />
+		<string id="WEA_notif_spring" text="Anúncios da primavera!" />
+		<string id="WEA_notif_summer" text="Anúncios do verão!" />
+		<string id="WEA_notif_autumn" text="Anúncios do outono!" />
+		<string id="WEA_notif_winter" text="Anúncios do inverno!" />
+		<string id="WEA_popup_title" text="Anúncio: {SEASON}" />
+		<string id="WEA_season_spring" text="Primavera" />
+		<string id="WEA_season_summer" text="Verão" />
+		<string id="WEA_season_autumn" text="Outono" />
+		<string id="WEA_season_winter" text="Inverno" />
+		<string id="WEA_hdr_deaths" text="Senhores mortos: {COUNT}" />
+		<string id="WEA_hdr_deaths_n" text="Senhores mortos: {COUNT} (e {NOTABLES} notáveis)" />
+		<string id="WEA_hdr_marriages" text="Casamentos: {COUNT}" />
+		<string id="WEA_hdr_comeofage" text="Atingiram a maioridade: {COUNT}" />
+		<string id="WEA_hdr_births" text="Crianças nascidas: {COUNT}" />
+		<string id="WEA_hdr_wars" text="Guerras declaradas: {COUNT}" />
+		<string id="WEA_wed" text="casou-se com" />
+		<string id="WEA_born_one" text="1 criança nascida" />
+		<string id="WEA_born_many" text="{COUNT} crianças nascidas" />
+		<string id="WEA_declared_war" text="declarou guerra a" />
+		<string id="WEA_quiet_season" text="Uma estação tranquila se passou na Calrádia. Nada digno de nota foi registrado." />
+		<string id="WEA_unknown" text="Desconhecido" />
+		<string id="WEA_clanless" text="Sem clã" />
+		<string id="WEA_clan_of_kingdom" text="{CLAN} de {KINGDOM}" />
+		<string id="WEA_cause_executed" text="executado" />
+		<string id="WEA_cause_battle" text="caiu em batalha" />
+		<string id="WEA_cause_oldage" text="morreu de velhice" />
+		<string id="WEA_cause_labor" text="morreu no parto" />
+		<string id="WEA_cause_other" text="morreu" />
+		<string id="WEA_close" text="Fechar" />
+	</strings>
+</base>

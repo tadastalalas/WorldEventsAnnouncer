@@ -1,0 +1,35 @@
+<Prefab>
+    <Window>
+        <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent">
+            <Children>
+                <Widget WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" MarginLeft="8" MarginRight="8" MarginTop="3" MarginBottom="3" IsVisible="@IsPlayerRow" Sprite="BlankWhiteSquare_9" Color="#D4AF37FF" AlphaFactor="0.12" />
+                
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="4" SuggestedHeight="64" HorizontalAlignment="Left" VerticalAlignment="Center" Sprite="BlankWhiteSquare_9" Color="@AccentColor" />
+                <Widget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="4" SuggestedHeight="64" HorizontalAlignment="Right" VerticalAlignment="Center" IsVisible="@HasBannerB" Sprite="BlankWhiteSquare_9" Color="@AccentColorB" />
+
+                <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="52" SuggestedHeight="72" HorizontalAlignment="Left" VerticalAlignment="Center" MarginLeft="20" IsVisible="@HasBannerA" DoNotPassEventsToChildren="true" Command.Click="ExecuteLinkA">
+                    <Children>
+                        <MaskedTextureWidget DataSource="{BannerA}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Clan.TornBanner" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" OverlayTextureScale="1" />
+                    </Children>
+                </ButtonWidget>
+
+                <ListPanel WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="190" HorizontalAlignment="Left" VerticalAlignment="Center" MarginLeft="86" StackLayout.LayoutMethod="VerticalBottomToTop">
+                    <Children>
+                        <RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Brush="Clan.Leader.Text" Brush.FontSize="19" Text="@TextA" />
+                        <RichTextWidget WidthSizePolicy="StretchToParent" HeightSizePolicy="CoverChildren" Brush="Clan.Leader.Text" Brush.FontSize="14" Brush.FontColor="#AAAAAAFF" Text="@TextASub" />
+                    </Children>
+                </ListPanel>
+
+                <RichTextWidget WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="130" HorizontalAlignment="Center" VerticalAlignment="Center" Brush="Popup.Description.Text" Brush.FontSize="15" Brush.TextHorizontalAlignment="Center" Text="@TextCenter" />
+
+                <RichTextWidget WidthSizePolicy="Fixed" HeightSizePolicy="CoverChildren" SuggestedWidth="190" HorizontalAlignment="Right" VerticalAlignment="Center" MarginRight="86" IsVisible="@HasBannerB" Brush="Clan.Leader.Text" Brush.FontSize="19" Brush.TextHorizontalAlignment="Right" Text="@TextB" />
+
+                <ButtonWidget WidthSizePolicy="Fixed" HeightSizePolicy="Fixed" SuggestedWidth="52" SuggestedHeight="72" HorizontalAlignment="Right" VerticalAlignment="Center" MarginRight="20" IsVisible="@HasBannerB" DoNotPassEventsToChildren="true" Command.Click="ExecuteLinkB">
+                    <Children>
+                        <MaskedTextureWidget DataSource="{BannerB}" WidthSizePolicy="StretchToParent" HeightSizePolicy="StretchToParent" Brush="Clan.TornBanner" AdditionalArgs="@AdditionalArgs" ImageId="@Id" TextureProviderName="@TextureProviderName" OverlayTextureScale="1" />
+                    </Children>
+                </ButtonWidget>
+            </Children>
+        </Widget>
+    </Window>
+</Prefab>

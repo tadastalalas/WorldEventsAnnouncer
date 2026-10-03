@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="日本語" />
+	</tags>
+	<strings>
+		<string id="WEA_mcm_name" text="World Events Announcer 設定" />
+		<string id="WEA_mcm_group_main" text="メイン設定" />
+		<string id="WEA_mcm_sound" text="ポップアップ通知音" />
+		<string id="WEA_mcm_sound_hint" text="季節のマップ通知ポップアップの音を選択します。[デフォルト: event:/ui/notification/quest_start]" />
+		<string id="WEA_mcm_group_sections" text="告知セクション" />
+		<string id="WEA_mcm_show_deaths" text="死亡を表示" />
+		<string id="WEA_mcm_show_deaths_hint" text="季節の告知に死亡セクションを表示します。[デフォルト: 有効]" />
+		<string id="WEA_mcm_show_marriages" text="結婚を表示" />
+		<string id="WEA_mcm_show_marriages_hint" text="季節の告知に結婚セクションを表示します。[デフォルト: 有効]" />
+		<string id="WEA_mcm_show_comeofage" text="成人を表示" />
+		<string id="WEA_mcm_show_comeofage_hint" text="季節の告知に成人セクションを表示します。[デフォルト: 有効]" />
+		<string id="WEA_mcm_show_births" text="誕生を表示" />
+		<string id="WEA_mcm_show_births_hint" text="季節の告知に誕生セクションを表示します。[デフォルト: 有効]" />
+		<string id="WEA_mcm_show_wars" text="戦争を表示" />
+		<string id="WEA_mcm_show_wars_hint" text="季節の告知に宣戦布告セクションを表示します。[デフォルト: 有効]" />
+		<string id="WEA_notif_spring" text="春の告知！" />
+		<string id="WEA_notif_summer" text="夏の告知！" />
+		<string id="WEA_notif_autumn" text="秋の告知！" />
+		<string id="WEA_notif_winter" text="冬の告知！" />
+		<string id="WEA_popup_title" text="{SEASON}の告知" />
+		<string id="WEA_season_spring" text="春" />
+		<string id="WEA_season_summer" text="夏" />
+		<string id="WEA_season_autumn" text="秋" />
+		<string id="WEA_season_winter" text="冬" />
+		<string id="WEA_hdr_deaths" text="死亡した領主: {COUNT}" />
+		<string id="WEA_hdr_deaths_n" text="死亡した領主: {COUNT}（他に有力者{NOTABLES}人）" />
+		<string id="WEA_hdr_marriages" text="結婚: {COUNT}" />
+		<string id="WEA_hdr_comeofage" text="成人: {COUNT}" />
+		<string id="WEA_hdr_births" text="誕生した子供: {COUNT}" />
+		<string id="WEA_hdr_wars" text="宣戦布告: {COUNT}" />
+		<string id="WEA_wed" text="結婚" />
+		<string id="WEA_born_one" text="子供が1人誕生" />
+		<string id="WEA_born_many" text="子供が{COUNT}人誕生" />
+		<string id="WEA_declared_war" text="宣戦布告" />
+		<string id="WEA_quiet_season" text="カルラディアは穏やかな季節を過ごした。特筆すべき出来事はなかった。" />
+		<string id="WEA_unknown" text="不明" />
+		<string id="WEA_clanless" text="氏族なし" />
+		<string id="WEA_clan_of_kingdom" text="{KINGDOM}の{CLAN}" />
+		<string id="WEA_cause_executed" text="処刑された" />
+		<string id="WEA_cause_battle" text="戦死した" />
+		<string id="WEA_cause_oldage" text="老衰で死去" />
+		<string id="WEA_cause_labor" text="出産で死去" />
+		<string id="WEA_cause_other" text="死去" />
+		<string id="WEA_close" text="閉じる" />
+	</strings>
+</base>

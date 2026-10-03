@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<base xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema" type="string">
+	<tags>
+		<tag language="한국어" />
+	</tags>
+	<strings>
+		<string id="WEA_mcm_name" text="World Events Announcer 설정" />
+		<string id="WEA_mcm_group_main" text="주요 설정" />
+		<string id="WEA_mcm_sound" text="팝업 알림 소리" />
+		<string id="WEA_mcm_sound_hint" text="계절 지도 알림 팝업에 재생할 소리를 선택합니다. [기본값: event:/ui/notification/quest_start]" />
+		<string id="WEA_mcm_group_sections" text="공지 섹션" />
+		<string id="WEA_mcm_show_deaths" text="사망 표시" />
+		<string id="WEA_mcm_show_deaths_hint" text="계절 공지에 사망 섹션을 표시합니다. [기본값: 활성화]" />
+		<string id="WEA_mcm_show_marriages" text="결혼 표시" />
+		<string id="WEA_mcm_show_marriages_hint" text="계절 공지에 결혼 섹션을 표시합니다. [기본값: 활성화]" />
+		<string id="WEA_mcm_show_comeofage" text="성인 표시" />
+		<string id="WEA_mcm_show_comeofage_hint" text="계절 공지에 성인이 된 영웅 섹션을 표시합니다. [기본값: 활성화]" />
+		<string id="WEA_mcm_show_births" text="출생 표시" />
+		<string id="WEA_mcm_show_births_hint" text="계절 공지에 출생 섹션을 표시합니다. [기본값: 활성화]" />
+		<string id="WEA_mcm_show_wars" text="전쟁 표시" />
+		<string id="WEA_mcm_show_wars_hint" text="계절 공지에 선전포고 섹션을 표시합니다. [기본값: 활성화]" />
+		<string id="WEA_notif_spring" text="봄 소식!" />
+		<string id="WEA_notif_summer" text="여름 소식!" />
+		<string id="WEA_notif_autumn" text="가을 소식!" />
+		<string id="WEA_notif_winter" text="겨울 소식!" />
+		<string id="WEA_popup_title" text="{SEASON} 소식" />
+		<string id="WEA_season_spring" text="봄" />
+		<string id="WEA_season_summer" text="여름" />
+		<string id="WEA_season_autumn" text="가을" />
+		<string id="WEA_season_winter" text="겨울" />
+		<string id="WEA_hdr_deaths" text="사망한 영주: {COUNT}" />
+		<string id="WEA_hdr_deaths_n" text="사망한 영주: {COUNT} (유지 {NOTABLES}명 포함)" />
+		<string id="WEA_hdr_marriages" text="결혼: {COUNT}" />
+		<string id="WEA_hdr_comeofage" text="성인이 된 영웅: {COUNT}" />
+		<string id="WEA_hdr_births" text="태어난 아이: {COUNT}" />
+		<string id="WEA_hdr_wars" text="선전포고: {COUNT}" />
+		<string id="WEA_wed" text="결혼" />
+		<string id="WEA_born_one" text="아이 1명 출생" />
+		<string id="WEA_born_many" text="아이 {COUNT}명 출생" />
+		<string id="WEA_declared_war" text="선전포고" />
+		<string id="WEA_quiet_season" text="칼라디아에 조용한 계절이 지나갔습니다. 특별한 일은 기록되지 않았습니다." />
+		<string id="WEA_unknown" text="알 수 없음" />
+		<string id="WEA_clanless" text="클랜 없음" />
+		<string id="WEA_clan_of_kingdom" text="{KINGDOM}의 {CLAN}" />
+		<string id="WEA_cause_executed" text="처형됨" />
+		<string id="WEA_cause_battle" text="전사" />
+		<string id="WEA_cause_oldage" text="노환으로 사망" />
+		<string id="WEA_cause_labor" text="출산 중 사망" />
+		<string id="WEA_cause_other" text="사망" />
+		<string id="WEA_close" text="닫기" />
+	</strings>
+</base>

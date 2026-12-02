@@ -48,5 +48,32 @@
 		<string id="WEA_cause_labor" text="умерла при родах" />
 		<string id="WEA_cause_other" text="умер" />
 		<string id="WEA_close" text="Закрыть" />
+		<string id="WEA_mcm_hide_minor_wars" text="Скрывать войны малых фракций" />
+		<string id="WEA_mcm_hide_minor_wars_hint" text="Скрывать строки войны и мира с участием мятежных кланов или малых фракций. [По умолчанию: включено]" />
+		<string id="WEA_mcm_show_peace" text="Показывать мирные договоры" />
+		<string id="WEA_mcm_show_peace_hint" text="Показывать раздел мирных договоров в сезонном объявлении. [По умолчанию: включено]" />
+		<string id="WEA_mcm_show_defections" text="Показывать смену верности" />
+		<string id="WEA_mcm_show_defections_hint" text="Показывать кланы, которые присоединились, ушли, перешли на другую сторону или восстали. [По умолчанию: включено]" />
+		<string id="WEA_mcm_show_kingdoms" text="Показывать основанные/уничтоженные королевства" />
+		<string id="WEA_mcm_show_kingdoms_hint" text="Показывать королевства, которые были основаны или уничтожены. [По умолчанию: включено]" />
+		<string id="WEA_popup_subtitle" text="Год {YEAR}, конец сезона: {SEASON}" />
+		<string id="WEA_hdr_peace" text="Мирные договоры: {COUNT}" />
+		<string id="WEA_hdr_defections" text="Кланы, сменившие верность: {COUNT}" />
+		<string id="WEA_hdr_kingdoms" text="Возникшие и павшие королевства: {COUNT}" />
+		<string id="WEA_cause_executed_by" text="казнён по приказу" />
+		<string id="WEA_gave_birth" text="рожает ребёнка" />
+		<string id="WEA_gave_birth_many" text="рождено детей: {COUNT}" />
+		<string id="WEA_made_peace" text="заключает мир с" />
+		<string id="WEA_defected_to" text="переходит к" />
+		<string id="WEA_joined" text="присоединяется к" />
+		<string id="WEA_left" text="покидает" />
+		<string id="WEA_rebelled" text="восстаёт против" />
+		<string id="WEA_formerly_of" text="ранее: {KINGDOM}" />
+		<string id="WEA_kingdom_created" text="основано" />
+		<string id="WEA_kingdom_destroyed" text="уничтожено" />
+		<string id="WEA_ruled_by" text="правитель: {NAME}" />
+		<string id="WEA_k3TzQ8v" text="Технические настройки" />
+		<string id="WEA_Rm4xP2d" text="Логирование для отладки" />
+		<string id="WEA_bN7wYc5" text="Логирование для отладки (только на английском). [По умолчанию: выключено]" />
 	</strings>
 </base>

@@ -1,0 +1,39 @@
+﻿## WEA v1.5.7.0
+
+- Migrated the mod to the shared standard (SDK project, Module Loader, optional MCM, file logger, central texts). No gameplay change.
+- Project: `WorldEventsAnnouncer.csproj` now uses `Bannerlord.BuildResourcesLite.Sdk/1.2.3.41`, `netstandard2.0`, one DLL per game version (`WorldEventsAnnouncer.v<GameVersion>.dll`, `DefineConstants` `v<GameVersion>` label).
+  - Packages: `Bannerlord.ModuleLoader.Injector` 1.0.1.50, `Lib.Harmony` 2.4.2 (compile only), `Bannerlord.MCM` 5.13.1 (compile only), `BUTR.Harmony.Analyzer` 1.0.1.50.
+  - Removed `TargetFrameworks` (net472;net6), `Bannerlord.BuildResources`, `Harmony.Extensions`, `Nullable`, `IsExternalInit`, the game `HintPath` references and the old deploy targets.
+  - `Version` 1.5.7.0 (was 1.1.0). `ModuleName` "World Events Announcer", `ModuleUrl` Nexus mod 12730.
+- `_Module\SubModule.xml`: schema header and tokens (`$harmonyversion$`, `$mcmversion$`); `Bannerlord.Harmony` required first; MCM moved from `DependedModules` to an optional `LoadBeforeThis` metadata entry; `StoryMode` dependency dropped (the mod uses nothing from it); one SubModule entry `Bannerlord.ModuleLoader.WorldEventsAnnouncer` with `LoaderFilter` `WorldEventsAnnouncer.*.dll`.
+- Files split out of `SubModule.cs` and `WeaPopupVms.cs` (both old files removed; `MCMSettings.cs` moved):
+  - `Behaviors\WorldEventsBehavior.cs` (namespace `WorldEventsAnnouncer.Behaviors`): event recording, season change, `BuildNotification`, `SeasonName`, SyncData. `OnGameLoadedEvent` lambda became a named method; `BuildNotification` is `internal` (console commands).
+  - `UI\WeaPopupLayer.cs`: Gauntlet layer, Esc, encyclopedia suspend/resume, time pause (moved from the behavior, code unchanged).
+  - `UI\WeaPopupVm.cs`, `UI\WeaRowVm.cs`, `UI\WeaMapNotificationVm.cs`, `UI\CustomWorldEventsAnnouncer{Autumn,Spring,Summer,Winter}MapNotificationVm.cs`.
+  - `Data\WeaSeasonNotification.cs`, `Data\CustomWorldEventsAnnouncer{Autumn,Spring,Summer,Winter}MapNotification.cs`, `Data\CustomSaveDefiner.cs`.
+  - `Patches\MapNotificationVMPatch.cs` (was `PopulateNotificationsPatch`): `_itemConstructors` now looked up once with `AccessTools.Field(typeof(MapNotificationVM), …)` instead of the string type name.
+  - `Diagnostics\ConsoleCommands.cs`: `wea.announcement_window`, `wea.popup_current_season` (moved from the behavior, same names and output).
+  - `Core\RecordFormat.cs`: the saved record tags, field counts, `Join` and `Split` (was `Parts`). Same tags and order as before.
+- Harmony: id `WorldEventsAnnouncerPatch` kept (already ≠ ModuleId) in `Core\ModInfo.HarmonyId`; `PatchAll()` → `PatchAll(typeof(SubModule).Assembly)` (the no-argument form can pick the loader's assembly under Bannerlord.ModuleLoader).
+- Settings: MCM loaded → MCM only; otherwise `Modules\WorldEventsAnnouncer\ModConfiguration.xml` only.
+  - New `Data\ModConfiguration.cs` (XmlSerializer POCO; defaults and the sound list as consts), `Core\ModSettings.cs` (the only settings access; MCM read live in `NoInlining` methods, XML cached; `Reload()` in `SubModule.OnGameStart`), `_Module\ModConfiguration.xml` (shipped defaults).
+  - XML sections and keys: `MainSettings` (`NotificationSound` as a text path, `HideMinorFactionWars`), `AnnouncementSections` (`ShowDeaths`, `ShowMarriages`, `ShowComeOfAge`, `ShowBirths`, `ShowWars`, `ShowPeace`, `ShowDefections`, `ShowKingdoms`), `TechnicalSettings` (`LoggingEnabled`). An unknown sound path falls back to `event:/ui/notification/quest_start` (in memory only).
+  - `Data\MCMSettings.cs` keeps Id `WorldEventsAnnouncerSettings`, FolderName `WorldEventsAnnouncer`, FormatType `json2`, the property names and the dropdown order (players keep their settings). New group "Technical settings" last, `LoggingEnabled` its only entry.
+- Logging: new `Diagnostics\WeaLog.cs` (`logs\` in the module folder). Warnings always, debug lines only with `LoggingEnabled`. The popup open failure is now `WeaLog.Error` instead of a red `InformationManager` message. New debug line per season change (counts per section).
+- Texts: every player-visible string moved to `Core\Texts.cs` (`Texts.Ids` holds the `{=id}English` strings). No `{=` outside `Texts.cs`.
+  - New ids: `WEA_k3TzQ8v` "Technical settings", `WEA_Rm4xP2d` "Logging for debugging", `WEA_bN7wYc5` (hint).
+  - The 12 translations had 44 of the 68 English rows; the 24 missing rows and the 3 new ones added (AI translations, native check welcome). All 71 ids now have a row in all 13 language files, same order as English.
+  - CNs / CNt: Cartoonist57's translations (his 1.1.0 pack, all 68 old ids) merged into `std_module_strings_xml-zho-CN.xml` / `-zho-HK.xml` (our file names and `language_data.xml` kept). The 3 new ids keep our rows; the logging hint is reworded to his `[ 预设：停用 ]` / `[ 預設：停用 ]` style, the labels match his wording in other mods.
+- Literals: player-row sort boost → `WeaPopupVm.PlayerRowSortBoost`; gray → `WeaRowVm.GrayLevel`; layer/movie/hotkey names → consts in `WeaPopupLayer`; notification identifiers → consts in each VM.
+- 1.5.7 differences: none. Every vanilla API the mod calls was checked against the 1.5.7 source (campaign events, `KillCharacterAction`/`ChangeKingdomAction` details, `MapNotificationVM.PopulateTypeDictionary` + `_itemConstructors`, `MapNotificationItemBaseVM`, `GauntletLayer`/`GauntletMovieIdentifier`, `BannerImageIdentifierVM`, `HeroVM`, `CommandLineFunctionality`). No `#if`.
+- Save compatibility: none. SyncData keys, saved class names, `CustomSaveDefiner` base id 130572222 and class ids 1–5, `SaveableField` ids 10–19 and the behavior name are unchanged. Namespace moves are safe (the save system uses the definer ids; the behavior StringId is the type name).
+- Added `_Module\Changelog.txt`, this file, `FEATURES.md`, `NexusDescription.txt` and `.github\copilot-instructions.md`.
+- `_Module\GUI\Brushes\CustomWorldEventsAnnouncerMapNotification.xml`: added the missing vanilla 1.5.7 `blood_feud_*` layers and styles (6 each), same sprites as the ArenaOverhaulRedux and Education brush files. The file replaces `Map.Notification.Type.Circle.Image`, so blood feud notifications had no icon with the mod loaded. No other style was missing compared with the other mods' copies.
+- To test:
+  - Build: delete `bin\` and `obj\` first, then run `..\Build-AllVersions.ps1`.
+  - With MCM: the settings menu, old settings kept (sound choice, sections), "Technical settings" last.
+  - Without MCM: `ModConfiguration.xml` is created, read, an invalid sound path falls back; the log file with `LoggingEnabled` on and off.
+  - Season change: map notification icon per season, sound, popup rows, encyclopedia links (popup hides and comes back), Esc and Close, time paused while open.
+  - An old save with pending season notices (they still open); `wea.announcement_window` and `wea.popup_current_season` in the console.
+  - A blood feud notification on 1.5.7 shows its icon.
+  - On 1.5.7 and 1.4.8.

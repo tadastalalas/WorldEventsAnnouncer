@@ -72,5 +72,8 @@
 		<string id="WEA_kingdom_created" text="was founded" />
 		<string id="WEA_kingdom_destroyed" text="was destroyed" />
 		<string id="WEA_ruled_by" text="ruled by {NAME}" />
+		<string id="WEA_k3TzQ8v" text="Technical settings" />
+		<string id="WEA_Rm4xP2d" text="Logging for debugging" />
+		<string id="WEA_bN7wYc5" text="Logging for debugging (English only). [Default: disabled]" />
 	</strings>
 </base>

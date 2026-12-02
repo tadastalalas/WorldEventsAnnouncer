@@ -4,21 +4,21 @@
 		<tag language="繁體中文" />
 	</tags>
 	<strings>
-		<string id="WEA_mcm_name" text="世界事件播報設定" />
+		<string id="WEA_mcm_name" text="世界消息傳報員設定" />
 		<string id="WEA_mcm_group_main" text="主要設定" />
-		<string id="WEA_mcm_sound" text="彈窗通知音效" />
-		<string id="WEA_mcm_sound_hint" text="選擇季節地圖通知彈窗的音效。[預設: event:/ui/notification/quest_start]" />
-		<string id="WEA_mcm_group_sections" text="公告欄目" />
+		<string id="WEA_mcm_sound" text="彈出通知音效" />
+		<string id="WEA_mcm_sound_hint" text="選擇季節地圖通知彈出視窗播放的音效。[ 預設：event:/ui/notification/quest_start ]" />
+		<string id="WEA_mcm_group_sections" text="公告項目" />
 		<string id="WEA_mcm_show_deaths" text="顯示死亡" />
-		<string id="WEA_mcm_show_deaths_hint" text="在季節公告中顯示死亡欄目。[預設: 啟用]" />
+		<string id="WEA_mcm_show_deaths_hint" text="在季節公告中顯示死亡項目。[ 預設：啟用 ]" />
 		<string id="WEA_mcm_show_marriages" text="顯示婚姻" />
-		<string id="WEA_mcm_show_marriages_hint" text="在季節公告中顯示婚姻欄目。[預設: 啟用]" />
+		<string id="WEA_mcm_show_marriages_hint" text="在季節公告中顯示婚姻項目。[ 預設：啟用 ]" />
 		<string id="WEA_mcm_show_comeofage" text="顯示成年" />
-		<string id="WEA_mcm_show_comeofage_hint" text="在季節公告中顯示成年欄目。[預設: 啟用]" />
+		<string id="WEA_mcm_show_comeofage_hint" text="在季節公告中顯示成年項目。[ 預設：啟用 ]" />
 		<string id="WEA_mcm_show_births" text="顯示出生" />
-		<string id="WEA_mcm_show_births_hint" text="在季節公告中顯示出生欄目。[預設: 啟用]" />
+		<string id="WEA_mcm_show_births_hint" text="在季節公告中顯示出生項目。[ 預設：啟用 ]" />
 		<string id="WEA_mcm_show_wars" text="顯示戰爭" />
-		<string id="WEA_mcm_show_wars_hint" text="在季節公告中顯示宣戰欄目。[預設: 啟用]" />
+		<string id="WEA_mcm_show_wars_hint" text="在季節公告中顯示宣戰項目。[ 預設：啟用 ]" />
 		<string id="WEA_notif_spring" text="春季公告！" />
 		<string id="WEA_notif_summer" text="夏季公告！" />
 		<string id="WEA_notif_autumn" text="秋季公告！" />
@@ -28,14 +28,14 @@
 		<string id="WEA_season_summer" text="夏季" />
 		<string id="WEA_season_autumn" text="秋季" />
 		<string id="WEA_season_winter" text="冬季" />
-		<string id="WEA_hdr_deaths" text="領主死亡: {COUNT}" />
-		<string id="WEA_hdr_deaths_n" text="領主死亡: {COUNT}（另有{NOTABLES}位名流）" />
-		<string id="WEA_hdr_marriages" text="婚姻: {COUNT}" />
-		<string id="WEA_hdr_comeofage" text="成年: {COUNT}" />
-		<string id="WEA_hdr_births" text="新生兒: {COUNT}" />
-		<string id="WEA_hdr_wars" text="宣戰: {COUNT}" />
+		<string id="WEA_hdr_deaths" text="領主死亡：{COUNT}" />
+		<string id="WEA_hdr_deaths_n" text="領主死亡：{COUNT}（另有{NOTABLES}位要人）" />
+		<string id="WEA_hdr_marriages" text="婚姻：{COUNT}" />
+		<string id="WEA_hdr_comeofage" text="成年：{COUNT}" />
+		<string id="WEA_hdr_births" text="新生兒：{COUNT}" />
+		<string id="WEA_hdr_wars" text="宣戰：{COUNT}" />
 		<string id="WEA_wed" text="迎娶" />
-		<string id="WEA_born_one" text="1名孩子出生" />
+		<string id="WEA_born_one" text="1 名孩子出生" />
 		<string id="WEA_born_many" text="{COUNT}名孩子出生" />
 		<string id="WEA_declared_war" text="宣戰" />
 		<string id="WEA_quiet_season" text="卡拉迪亞度過了一個平靜的季節，沒有值得記錄的事件。" />
@@ -48,5 +48,32 @@
 		<string id="WEA_cause_labor" text="死於難產" />
 		<string id="WEA_cause_other" text="去世" />
 		<string id="WEA_close" text="關閉" />
+		<string id="WEA_mcm_hide_minor_wars" text="隱藏小型派系戰爭" />
+		<string id="WEA_mcm_hide_minor_wars_hint" text="隱藏涉及叛亂家族或小型派系的戰爭與議和項目。[ 預設：啟用 ]" />
+		<string id="WEA_mcm_show_peace" text="顯示議和條約" />
+		<string id="WEA_mcm_show_peace_hint" text="在季節公告中顯示議和條約項目。[ 預設：啟用 ]" />
+		<string id="WEA_mcm_show_defections" text="顯示效忠變動" />
+		<string id="WEA_mcm_show_defections_hint" text="顯示加入、脫離、投靠或叛亂的家族。[ 預設：啟用 ]" />
+		<string id="WEA_mcm_show_kingdoms" text="顯示王國建立／滅亡" />
+		<string id="WEA_mcm_show_kingdoms_hint" text="顯示新建立或已滅亡的王國。[ 預設：啟用 ]" />
+		<string id="WEA_popup_subtitle" text="{YEAR}年，{SEASON}結束" />
+		<string id="WEA_hdr_peace" text="議和條約：{COUNT}" />
+		<string id="WEA_hdr_defections" text="家族變更效忠：{COUNT}" />
+		<string id="WEA_hdr_kingdoms" text="王國興亡：{COUNT}" />
+		<string id="WEA_cause_executed_by" text="被處決，處決者：" />
+		<string id="WEA_gave_birth" text="誕下孩子" />
+		<string id="WEA_gave_birth_many" text="誕下{COUNT}名孩子" />
+		<string id="WEA_made_peace" text="議和" />
+		<string id="WEA_defected_to" text="投靠" />
+		<string id="WEA_joined" text="加入" />
+		<string id="WEA_left" text="脫離" />
+		<string id="WEA_rebelled" text="起兵反抗" />
+		<string id="WEA_formerly_of" text="前屬{KINGDOM}" />
+		<string id="WEA_kingdom_created" text="建立" />
+		<string id="WEA_kingdom_destroyed" text="滅亡" />
+		<string id="WEA_ruled_by" text="由{NAME}統治" />
+		<string id="WEA_k3TzQ8v" text="技術設定" />
+		<string id="WEA_Rm4xP2d" text="除錯日誌" />
+		<string id="WEA_bN7wYc5" text="除錯日誌（僅限英文）。[ 預設：停用 ]" />
 	</strings>
 </base>

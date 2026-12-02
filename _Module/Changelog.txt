@@ -1,0 +1,9 @@
+﻿WEA v1.5.7.0 :
+
+- Added support for game versions 1.5.7, 1.4.8 and 1.4.7.
+- MCM is no longer a hard requirement. If MCM is not installed, use the ModConfiguration.xml file in the mod folder to configure the mod.
+- New "Logging for debugging" setting in the new "Technical settings" group (default off). The log is written to Modules\WorldEventsAnnouncer\logs.
+- Simplified Chinese and Traditional Chinese translations by Cartoonist57.
+- Completed the translations of the newer texts (peace, allegiance changes, kingdoms and their settings) in the other 10 languages.
+- The mod no longer requires StoryMode.
+- Fixed blood feud map notifications showing no icon on game version 1.5.7.

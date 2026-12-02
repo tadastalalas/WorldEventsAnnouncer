@@ -48,5 +48,32 @@
 		<string id="WEA_cause_labor" text="doğum sırasında öldü" />
 		<string id="WEA_cause_other" text="öldü" />
 		<string id="WEA_close" text="Kapat" />
+		<string id="WEA_mcm_hide_minor_wars" text="Küçük Grup Savaşlarını Gizle" />
+		<string id="WEA_mcm_hide_minor_wars_hint" text="Asi klanları veya küçük grupları içeren savaş ve barış satırlarını gizler. [Varsayılan: açık]" />
+		<string id="WEA_mcm_show_peace" text="Barış Antlaşmalarını Göster" />
+		<string id="WEA_mcm_show_peace_hint" text="Mevsimsel duyuruda barış antlaşmaları bölümünü gösterir. [Varsayılan: açık]" />
+		<string id="WEA_mcm_show_defections" text="Bağlılık Değişikliklerini Göster" />
+		<string id="WEA_mcm_show_defections_hint" text="Katılan, ayrılan, saf değiştiren veya isyan eden klanları gösterir. [Varsayılan: açık]" />
+		<string id="WEA_mcm_show_kingdoms" text="Kurulan/Yıkılan Krallıkları Göster" />
+		<string id="WEA_mcm_show_kingdoms_hint" text="Kurulan veya yıkılan krallıkları gösterir. [Varsayılan: açık]" />
+		<string id="WEA_popup_subtitle" text="Yıl {YEAR}, {SEASON} sonu" />
+		<string id="WEA_hdr_peace" text="Barış antlaşmaları: {COUNT}" />
+		<string id="WEA_hdr_defections" text="Bağlılık değiştiren klanlar: {COUNT}" />
+		<string id="WEA_hdr_kingdoms" text="Yükselen ve düşen krallıklar: {COUNT}" />
+		<string id="WEA_cause_executed_by" text="idam edildi, idam eden:" />
+		<string id="WEA_gave_birth" text="doğum yaptı" />
+		<string id="WEA_gave_birth_many" text="{COUNT} çocuk doğurdu" />
+		<string id="WEA_made_peace" text="şununla barış yaptı:" />
+		<string id="WEA_defected_to" text="şuna geçti:" />
+		<string id="WEA_joined" text="şuna katıldı:" />
+		<string id="WEA_left" text="şuradan ayrıldı:" />
+		<string id="WEA_rebelled" text="şuna isyan etti:" />
+		<string id="WEA_formerly_of" text="eskiden {KINGDOM}" />
+		<string id="WEA_kingdom_created" text="kuruldu" />
+		<string id="WEA_kingdom_destroyed" text="yıkıldı" />
+		<string id="WEA_ruled_by" text="hükümdar: {NAME}" />
+		<string id="WEA_k3TzQ8v" text="Teknik ayarlar" />
+		<string id="WEA_Rm4xP2d" text="Hata ayıklama için günlük kaydı" />
+		<string id="WEA_bN7wYc5" text="Hata ayıklama için günlük kaydı (yalnızca İngilizce). [Varsayılan: kapalı]" />
 	</strings>
 </base>

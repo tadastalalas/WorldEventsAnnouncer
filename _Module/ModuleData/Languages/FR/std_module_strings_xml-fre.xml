@@ -48,5 +48,32 @@
 		<string id="WEA_cause_labor" text="morte en couches" />
 		<string id="WEA_cause_other" text="décédé" />
 		<string id="WEA_close" text="Fermer" />
+		<string id="WEA_mcm_hide_minor_wars" text="Masquer les guerres des factions mineures" />
+		<string id="WEA_mcm_hide_minor_wars_hint" text="Masque les lignes de guerre et de paix impliquant des clans rebelles ou des factions mineures. [Défaut : activé]" />
+		<string id="WEA_mcm_show_peace" text="Afficher les traités de paix" />
+		<string id="WEA_mcm_show_peace_hint" text="Affiche la section des traités de paix dans l'annonce saisonnière. [Défaut : activé]" />
+		<string id="WEA_mcm_show_defections" text="Afficher les changements d'allégeance" />
+		<string id="WEA_mcm_show_defections_hint" text="Affiche les clans qui ont rejoint, quitté, fait défection ou se sont rebellés. [Défaut : activé]" />
+		<string id="WEA_mcm_show_kingdoms" text="Afficher les royaumes fondés/détruits" />
+		<string id="WEA_mcm_show_kingdoms_hint" text="Affiche les royaumes qui ont été fondés ou détruits. [Défaut : activé]" />
+		<string id="WEA_popup_subtitle" text="Année {YEAR}, fin de la saison {SEASON}" />
+		<string id="WEA_hdr_peace" text="Traités de paix : {COUNT}" />
+		<string id="WEA_hdr_defections" text="Clans ayant changé d'allégeance : {COUNT}" />
+		<string id="WEA_hdr_kingdoms" text="Royaumes nés et tombés : {COUNT}" />
+		<string id="WEA_cause_executed_by" text="exécuté par" />
+		<string id="WEA_gave_birth" text="a donné naissance" />
+		<string id="WEA_gave_birth_many" text="a donné naissance à {COUNT} enfants" />
+		<string id="WEA_made_peace" text="a fait la paix avec" />
+		<string id="WEA_defected_to" text="a fait défection pour" />
+		<string id="WEA_joined" text="a rejoint" />
+		<string id="WEA_left" text="a quitté" />
+		<string id="WEA_rebelled" text="s'est rebellé contre" />
+		<string id="WEA_formerly_of" text="anciennement de {KINGDOM}" />
+		<string id="WEA_kingdom_created" text="a été fondé" />
+		<string id="WEA_kingdom_destroyed" text="a été détruit" />
+		<string id="WEA_ruled_by" text="dirigé par {NAME}" />
+		<string id="WEA_k3TzQ8v" text="Paramètres techniques" />
+		<string id="WEA_Rm4xP2d" text="Journalisation pour le débogage" />
+		<string id="WEA_bN7wYc5" text="Journalisation pour le débogage (anglais uniquement). [Défaut : désactivé]" />
 	</strings>
 </base>

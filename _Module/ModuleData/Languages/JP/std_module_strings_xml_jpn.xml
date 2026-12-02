@@ -48,5 +48,32 @@
 		<string id="WEA_cause_labor" text="出産で死去" />
 		<string id="WEA_cause_other" text="死去" />
 		<string id="WEA_close" text="閉じる" />
+		<string id="WEA_mcm_hide_minor_wars" text="小勢力の戦争を隠す" />
+		<string id="WEA_mcm_hide_minor_wars_hint" text="反乱氏族や小勢力が関わる戦争と講和の行を非表示にします。[デフォルト: 有効]" />
+		<string id="WEA_mcm_show_peace" text="講和条約を表示" />
+		<string id="WEA_mcm_show_peace_hint" text="季節の告知に講和条約セクションを表示します。[デフォルト: 有効]" />
+		<string id="WEA_mcm_show_defections" text="忠誠の変化を表示" />
+		<string id="WEA_mcm_show_defections_hint" text="加入、離脱、寝返り、反乱した氏族を表示します。[デフォルト: 有効]" />
+		<string id="WEA_mcm_show_kingdoms" text="王国の建国/滅亡を表示" />
+		<string id="WEA_mcm_show_kingdoms_hint" text="建国または滅亡した王国を表示します。[デフォルト: 有効]" />
+		<string id="WEA_popup_subtitle" text="{YEAR}年 {SEASON}の終わり" />
+		<string id="WEA_hdr_peace" text="講和条約: {COUNT}" />
+		<string id="WEA_hdr_defections" text="忠誠を変えた氏族: {COUNT}" />
+		<string id="WEA_hdr_kingdoms" text="王国の興亡: {COUNT}" />
+		<string id="WEA_cause_executed_by" text="処刑された。処刑者:" />
+		<string id="WEA_gave_birth" text="出産" />
+		<string id="WEA_gave_birth_many" text="{COUNT}人の子供を出産" />
+		<string id="WEA_made_peace" text="講和" />
+		<string id="WEA_defected_to" text="寝返り" />
+		<string id="WEA_joined" text="加入" />
+		<string id="WEA_left" text="離脱" />
+		<string id="WEA_rebelled" text="反乱" />
+		<string id="WEA_formerly_of" text="元{KINGDOM}所属" />
+		<string id="WEA_kingdom_created" text="建国" />
+		<string id="WEA_kingdom_destroyed" text="滅亡" />
+		<string id="WEA_ruled_by" text="統治者: {NAME}" />
+		<string id="WEA_k3TzQ8v" text="技術設定" />
+		<string id="WEA_Rm4xP2d" text="デバッグ用ログ" />
+		<string id="WEA_bN7wYc5" text="デバッグ用ログ（英語のみ）。[デフォルト: 無効]" />
 	</strings>
 </base>

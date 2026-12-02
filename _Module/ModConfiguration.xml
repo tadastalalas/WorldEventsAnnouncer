@@ -1,0 +1,24 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<!-- Used only when MCM is not installed. NotificationSound allowed values:
+     event:/ui/notification/quest_start (default), event:/ui/notification/quest_update,
+     event:/ui/notification/quest_finished, event:/ui/notification/peace, event:/ui/notification/war_declared.
+     Any other value falls back to event:/ui/notification/quest_start. -->
+<ModConfiguration>
+    <MainSettings>
+        <NotificationSound>event:/ui/notification/quest_start</NotificationSound>
+        <HideMinorFactionWars>true</HideMinorFactionWars>
+    </MainSettings>
+    <AnnouncementSections>
+        <ShowDeaths>true</ShowDeaths>
+        <ShowMarriages>true</ShowMarriages>
+        <ShowComeOfAge>true</ShowComeOfAge>
+        <ShowBirths>true</ShowBirths>
+        <ShowWars>true</ShowWars>
+        <ShowPeace>true</ShowPeace>
+        <ShowDefections>true</ShowDefections>
+        <ShowKingdoms>true</ShowKingdoms>
+    </AnnouncementSections>
+    <TechnicalSettings>
+        <LoggingEnabled>false</LoggingEnabled>
+    </TechnicalSettings>
+</ModConfiguration>

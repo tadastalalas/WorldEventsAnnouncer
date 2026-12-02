@@ -48,5 +48,32 @@
 		<string id="WEA_cause_labor" text="starb im Kindbett" />
 		<string id="WEA_cause_other" text="starb" />
 		<string id="WEA_close" text="Schließen" />
+		<string id="WEA_mcm_hide_minor_wars" text="Kriege kleiner Fraktionen ausblenden" />
+		<string id="WEA_mcm_hide_minor_wars_hint" text="Blendet Kriegs- und Friedenszeilen mit Rebellenclans oder kleinen Fraktionen aus. [Standard: aktiviert]" />
+		<string id="WEA_mcm_show_peace" text="Friedensverträge anzeigen" />
+		<string id="WEA_mcm_show_peace_hint" text="Zeigt den Abschnitt der Friedensverträge in der saisonalen Ankündigung. [Standard: aktiviert]" />
+		<string id="WEA_mcm_show_defections" text="Wechsel der Gefolgschaft anzeigen" />
+		<string id="WEA_mcm_show_defections_hint" text="Zeigt Clans, die beigetreten, ausgetreten oder übergelaufen sind oder rebelliert haben. [Standard: aktiviert]" />
+		<string id="WEA_mcm_show_kingdoms" text="Gegründete/zerstörte Königreiche anzeigen" />
+		<string id="WEA_mcm_show_kingdoms_hint" text="Zeigt Königreiche, die gegründet oder zerstört wurden. [Standard: aktiviert]" />
+		<string id="WEA_popup_subtitle" text="Jahr {YEAR}, Ende der Jahreszeit {SEASON}" />
+		<string id="WEA_hdr_peace" text="Friedensverträge: {COUNT}" />
+		<string id="WEA_hdr_defections" text="Clans mit neuer Gefolgschaft: {COUNT}" />
+		<string id="WEA_hdr_kingdoms" text="Aufgestiegene und gefallene Königreiche: {COUNT}" />
+		<string id="WEA_cause_executed_by" text="hingerichtet von" />
+		<string id="WEA_gave_birth" text="gebar ein Kind" />
+		<string id="WEA_gave_birth_many" text="gebar {COUNT} Kinder" />
+		<string id="WEA_made_peace" text="schloss Frieden mit" />
+		<string id="WEA_defected_to" text="lief über zu" />
+		<string id="WEA_joined" text="schloss sich an:" />
+		<string id="WEA_left" text="verließ" />
+		<string id="WEA_rebelled" text="rebellierte gegen" />
+		<string id="WEA_formerly_of" text="ehemals {KINGDOM}" />
+		<string id="WEA_kingdom_created" text="wurde gegründet" />
+		<string id="WEA_kingdom_destroyed" text="wurde zerstört" />
+		<string id="WEA_ruled_by" text="regiert von {NAME}" />
+		<string id="WEA_k3TzQ8v" text="Technische Einstellungen" />
+		<string id="WEA_Rm4xP2d" text="Protokollierung für Debugging" />
+		<string id="WEA_bN7wYc5" text="Protokollierung für Debugging (nur Englisch). [Standard: deaktiviert]" />
 	</strings>
 </base>

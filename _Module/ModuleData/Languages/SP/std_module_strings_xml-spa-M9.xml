@@ -48,5 +48,32 @@
 		<string id="WEA_cause_labor" text="murió en el parto" />
 		<string id="WEA_cause_other" text="murió" />
 		<string id="WEA_close" text="Cerrar" />
+		<string id="WEA_mcm_hide_minor_wars" text="Ocultar guerras de facciones menores" />
+		<string id="WEA_mcm_hide_minor_wars_hint" text="Oculta las filas de guerra y paz que involucran clanes rebeldes o facciones menores. [Predeterminado: activado]" />
+		<string id="WEA_mcm_show_peace" text="Mostrar tratados de paz" />
+		<string id="WEA_mcm_show_peace_hint" text="Muestra la sección de tratados de paz en el anuncio estacional. [Predeterminado: activado]" />
+		<string id="WEA_mcm_show_defections" text="Mostrar cambios de lealtad" />
+		<string id="WEA_mcm_show_defections_hint" text="Muestra los clanes que se unieron, se fueron, desertaron o se rebelaron. [Predeterminado: activado]" />
+		<string id="WEA_mcm_show_kingdoms" text="Mostrar reinos fundados/destruidos" />
+		<string id="WEA_mcm_show_kingdoms_hint" text="Muestra los reinos que fueron fundados o destruidos. [Predeterminado: activado]" />
+		<string id="WEA_popup_subtitle" text="Año {YEAR}, fin de {SEASON}" />
+		<string id="WEA_hdr_peace" text="Tratados de paz: {COUNT}" />
+		<string id="WEA_hdr_defections" text="Clanes que cambiaron de lealtad: {COUNT}" />
+		<string id="WEA_hdr_kingdoms" text="Reinos surgidos y caídos: {COUNT}" />
+		<string id="WEA_cause_executed_by" text="ejecutado por" />
+		<string id="WEA_gave_birth" text="dio a luz" />
+		<string id="WEA_gave_birth_many" text="dio a luz a {COUNT} niños" />
+		<string id="WEA_made_peace" text="hizo las paces con" />
+		<string id="WEA_defected_to" text="desertó a" />
+		<string id="WEA_joined" text="se unió a" />
+		<string id="WEA_left" text="abandonó" />
+		<string id="WEA_rebelled" text="se rebeló contra" />
+		<string id="WEA_formerly_of" text="anteriormente de {KINGDOM}" />
+		<string id="WEA_kingdom_created" text="fue fundado" />
+		<string id="WEA_kingdom_destroyed" text="fue destruido" />
+		<string id="WEA_ruled_by" text="gobernado por {NAME}" />
+		<string id="WEA_k3TzQ8v" text="Configuraciones técnicas" />
+		<string id="WEA_Rm4xP2d" text="Registro para depuración" />
+		<string id="WEA_bN7wYc5" text="Registro para depuración (solo en inglés). [Predeterminado: desactivado]" />
 	</strings>
 </base>

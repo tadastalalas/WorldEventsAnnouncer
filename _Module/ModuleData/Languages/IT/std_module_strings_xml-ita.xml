@@ -48,5 +48,32 @@
 		<string id="WEA_cause_labor" text="morta di parto" />
 		<string id="WEA_cause_other" text="morto" />
 		<string id="WEA_close" text="Chiudi" />
+		<string id="WEA_mcm_hide_minor_wars" text="Nascondi guerre delle fazioni minori" />
+		<string id="WEA_mcm_hide_minor_wars_hint" text="Nasconde le righe di guerra e pace che coinvolgono clan ribelli o fazioni minori. [Predefinito: attivato]" />
+		<string id="WEA_mcm_show_peace" text="Mostra trattati di pace" />
+		<string id="WEA_mcm_show_peace_hint" text="Mostra la sezione dei trattati di pace nell'annuncio stagionale. [Predefinito: attivato]" />
+		<string id="WEA_mcm_show_defections" text="Mostra cambi di fedeltà" />
+		<string id="WEA_mcm_show_defections_hint" text="Mostra i clan che si sono uniti, hanno lasciato, hanno disertato o si sono ribellati. [Predefinito: attivato]" />
+		<string id="WEA_mcm_show_kingdoms" text="Mostra regni fondati/distrutti" />
+		<string id="WEA_mcm_show_kingdoms_hint" text="Mostra i regni che sono stati fondati o distrutti. [Predefinito: attivato]" />
+		<string id="WEA_popup_subtitle" text="Anno {YEAR}, fine della stagione {SEASON}" />
+		<string id="WEA_hdr_peace" text="Trattati di pace: {COUNT}" />
+		<string id="WEA_hdr_defections" text="Clan che hanno cambiato fedeltà: {COUNT}" />
+		<string id="WEA_hdr_kingdoms" text="Regni sorti e caduti: {COUNT}" />
+		<string id="WEA_cause_executed_by" text="giustiziato da" />
+		<string id="WEA_gave_birth" text="ha partorito" />
+		<string id="WEA_gave_birth_many" text="ha partorito {COUNT} bambini" />
+		<string id="WEA_made_peace" text="ha fatto pace con" />
+		<string id="WEA_defected_to" text="ha disertato per" />
+		<string id="WEA_joined" text="si è unito a" />
+		<string id="WEA_left" text="ha lasciato" />
+		<string id="WEA_rebelled" text="si è ribellato contro" />
+		<string id="WEA_formerly_of" text="precedentemente di {KINGDOM}" />
+		<string id="WEA_kingdom_created" text="è stato fondato" />
+		<string id="WEA_kingdom_destroyed" text="è stato distrutto" />
+		<string id="WEA_ruled_by" text="governato da {NAME}" />
+		<string id="WEA_k3TzQ8v" text="Impostazioni tecniche" />
+		<string id="WEA_Rm4xP2d" text="Registrazione per il debug" />
+		<string id="WEA_bN7wYc5" text="Registrazione per il debug (solo in inglese). [Predefinito: disattivato]" />
 	</strings>
 </base>

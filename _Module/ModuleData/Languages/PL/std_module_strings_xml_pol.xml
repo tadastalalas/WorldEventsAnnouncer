@@ -48,5 +48,32 @@
 		<string id="WEA_cause_labor" text="zmarła przy porodzie" />
 		<string id="WEA_cause_other" text="zmarł" />
 		<string id="WEA_close" text="Zamknij" />
+		<string id="WEA_mcm_hide_minor_wars" text="Ukryj wojny pomniejszych frakcji" />
+		<string id="WEA_mcm_hide_minor_wars_hint" text="Ukrywa wiersze wojen i pokoju z udziałem klanów rebeliantów lub pomniejszych frakcji. [Domyślnie: włączone]" />
+		<string id="WEA_mcm_show_peace" text="Pokaż traktaty pokojowe" />
+		<string id="WEA_mcm_show_peace_hint" text="Pokazuje sekcję traktatów pokojowych w sezonowym ogłoszeniu. [Domyślnie: włączone]" />
+		<string id="WEA_mcm_show_defections" text="Pokaż zmiany lojalności" />
+		<string id="WEA_mcm_show_defections_hint" text="Pokazuje klany, które dołączyły, odeszły, zdezerterowały lub zbuntowały się. [Domyślnie: włączone]" />
+		<string id="WEA_mcm_show_kingdoms" text="Pokaż założone/zniszczone królestwa" />
+		<string id="WEA_mcm_show_kingdoms_hint" text="Pokazuje królestwa, które zostały założone lub zniszczone. [Domyślnie: włączone]" />
+		<string id="WEA_popup_subtitle" text="Rok {YEAR}, koniec pory roku: {SEASON}" />
+		<string id="WEA_hdr_peace" text="Traktaty pokojowe: {COUNT}" />
+		<string id="WEA_hdr_defections" text="Klany, które zmieniły lojalność: {COUNT}" />
+		<string id="WEA_hdr_kingdoms" text="Królestwa powstałe i upadłe: {COUNT}" />
+		<string id="WEA_cause_executed_by" text="stracony przez" />
+		<string id="WEA_gave_birth" text="rodzi dziecko" />
+		<string id="WEA_gave_birth_many" text="urodzonych dzieci: {COUNT}" />
+		<string id="WEA_made_peace" text="zawiera pokój z" />
+		<string id="WEA_defected_to" text="przechodzi do" />
+		<string id="WEA_joined" text="dołącza do" />
+		<string id="WEA_left" text="opuszcza" />
+		<string id="WEA_rebelled" text="buntuje się przeciwko" />
+		<string id="WEA_formerly_of" text="dawniej: {KINGDOM}" />
+		<string id="WEA_kingdom_created" text="zostaje założone" />
+		<string id="WEA_kingdom_destroyed" text="zostaje zniszczone" />
+		<string id="WEA_ruled_by" text="władca: {NAME}" />
+		<string id="WEA_k3TzQ8v" text="Ustawienia techniczne" />
+		<string id="WEA_Rm4xP2d" text="Rejestrowanie do debugowania" />
+		<string id="WEA_bN7wYc5" text="Rejestrowanie do debugowania (tylko w języku angielskim). [Domyślnie: wyłączone]" />
 	</strings>
 </base>

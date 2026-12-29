@@ -6,9 +6,6 @@ namespace WorldEventsAnnouncer.Core;
 internal static class ModInfo
 {
     internal const string ModuleId = "WorldEventsAnnouncer";
-    // Kept exception: released id, already different from the ModuleId (not <ModuleId>.Harmony).
-    // Never equal to ModuleId: Bannerlord.ModuleLoader patches under the ModuleId, and UnpatchAll(HarmonyId) must not remove those patches.
-    internal const string HarmonyId = "WorldEventsAnnouncerPatch";
     internal const string ConfigurationFileName = "ModConfiguration.xml";
     internal const string LogFolderName = "logs";
 

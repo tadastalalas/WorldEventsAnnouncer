@@ -1,5 +1,4 @@
-﻿using HarmonyLib;
-using TaleWorlds.CampaignSystem;
+﻿using TaleWorlds.CampaignSystem;
 using TaleWorlds.Core;
 using TaleWorlds.MountAndBlade;
 using WorldEventsAnnouncer.Behaviors;
@@ -13,9 +12,13 @@ public class SubModule : MBSubModuleBase
     protected override void OnSubModuleLoad()
     {
         base.OnSubModuleLoad();
-        // Assembly passed explicitly: the no-argument PatchAll() takes it from the call stack, which under the
-        // module loader can be the loader's assembly, so no patch would be applied.
-        new Harmony(ModInfo.HarmonyId).PatchAll(typeof(SubModule).Assembly);
+        MapNotificationRegistration.Enable();
+    }
+
+    protected override void OnSubModuleUnloaded()
+    {
+        base.OnSubModuleUnloaded();
+        MapNotificationRegistration.Disable();
     }
 
     protected override void InitializeGameStarter(Game game, IGameStarter starterObject)

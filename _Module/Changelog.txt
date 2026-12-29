@@ -1,4 +1,11 @@
-﻿WEA v1.5.7.0 :
+WEA v1.5.7.1 :
+
+- This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files" on Nexus.
+- Harmony is no longer needed.
+- Fixed the round map notifications of some other mods losing their icons when this mod was installed too.
+- Fixed the small "more notifications" animation on the map running at half speed.
+
+WEA v1.5.7.0 :
 
 - Added support for game versions 1.5.7, 1.4.8 and 1.4.7.
 - MCM is no longer a hard requirement. If MCM is not installed, use the ModConfiguration.xml file in the mod folder to configure the mod.

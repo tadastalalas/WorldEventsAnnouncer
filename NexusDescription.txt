@@ -1,80 +1,106 @@
-[center][size=4]At the end of every season, a [color=#93c47d]map notification[/color] opens an [color=#93c47d]announcement[/color] of everything that happened in [color=#93c47d]Calradia[/color].[/size]
-[size=3]Deaths, marriages, births, wars, peace treaties, allegiance changes and kingdoms risen and fallen, all in one window.[/size]
+[center][size=4]At the end of every season, a [color=#93c47d]map notification[/color] opens an [color=#93c47d]announcement[/color] of everything that happened in Calradia.[/size]
+[size=3]Deaths, marriages, births, wars, peace treaties, allegiance changes and kingdoms risen and fallen, [color=#93c47d]all in one window[/color].[/size]
 
-[color=#93c47d]Supported game versions: 1.5.7, 1.4.8, 1.4.7.[/color]
+[color=#93c47d][size=3]Supported game versions: 1.5.7. And legacy 1.4.8.[/size][/color]
 
-[img]https://i.ibb.co/23Lccnr2/Nexus-Desc-WEA.png[/img][/center]
+[img]https://i.ibb.co/q30GCfzq/Nexus-Desc-WEA.png[/img][/center]
+
+[color=#ffff00][size=4]Why this mod exists[/size][/color]
+   In the unmodded game, you hear the news of Calradia only as short lines in the message log.
+
+[color=#e06666]   A lord dies, a clan changes sides, a child is born: each time one line scrolls by, and it is easy to miss.[/color]
+[color=#ea9999]   At fast speed, a whole season goes by and you cannot say who died or who is at war now.[/color]
+
+[color=#93c47d][size=4]   This mod changes that.[/size][/color]
+
+   Now [color=#93c47d]every season ends with an overview[/color]. You see at a glance what happened to your own clan and kingdom, and then to everyone else.
+
+[color=#ffff00][size=4]Quick answers[/size][/color]
+   This mod is [color=#93c47d]plug and play[/color]: install it and play.
+
+[color=#6fa8dc]   Do I have to configure something? [/color][color=#93c47d]No.[/color] Every kind of event is already shown. The settings are only there if you want to see less.
+[color=#6fa8dc]   Can I add it to an ongoing save? [/color][color=#93c47d]Yes, anytime.[/color] You don't need a new campaign.
+[color=#6fa8dc]   Will it break my save? [/color][color=#93c47d]No.[/color] It keeps the events of the season in your save. To remove the mod, [color=#e06666]first open every season announcement[/color] that waits on the map, then save.
+[color=#6fa8dc]   Does it work without other mods or War Sails? [/color][color=#93c47d]Yes.[/color] It needs nothing else.
+[color=#6fa8dc]   Will it work with that other mod? [/color][color=#93c47d]Most likely yes.[/color] Only a mod that [color=#e06666]replaces the map notifications completely[/color] can get in its way. If you see something strange with another mod, tell me.
+
+[color=#ffff00][size=4]What's new in v1.5.7.1 (since v1.5.7.0)[/size][/color]
+[color=#ffd966]   This mod now only supports the latest game version, 1.5.7. The last version for 1.4.8 is under "Old files".[/color]
+[color=#93c47d]   Harmony is no longer needed.[/color]
+[color=#ffd966]   The round map notifications of other mods keep their icons when this mod is installed too.[/color]
+[color=#93c47d]   The small "more notifications" animation on the map runs at its normal speed again.[/color]
 
 [color=#ffff00][size=4]Features[/size][/color]
-[color=#ffd966]A seasonal map notification with its own icon for spring, summer, autumn and winter. Click it to open the announcement.[/color]
-[color=#93c47d]Lords who died, with the cause (executed, fell in battle, old age, childbirth) and who executed them, plus the number of notables who died.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#ffd966]Marriages.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]Heroes who came of age.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#ffd966]Children born, by clan and mother.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]Wars declared.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#ffd966]Peace treaties.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]Clans that joined, left, defected or rebelled.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#ffd966]Kingdoms founded or destroyed.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#93c47d]Wars and peace with rebel clans or minor factions can be hidden.[/color] ([color=#6aa84f]on[/color]/[color=#e06666]off[/color])
-[color=#ffd966]Your own clan and kingdom are listed first.[/color]
-[color=#93c47d]Click a portrait or banner to open its encyclopedia page. Close it and the announcement comes back.[/color]
-[color=#ffd966]Time is paused while the announcement is open. Close it with the button or Esc.[/color]
-[color=#93c47d]Choose the sound the notification plays.[/color]
-[color=#ffd966]Works with or without Mod Configuration Menu.[/color]
-[color=#93c47d]Translations for 12 languages.[/color]
+[color=#6fa8dc][size=3]An announcement every season[/size][/color]
+[color=#ffd966]   A map notification with its own icon for spring, summer, autumn and winter. Click it to open the announcement.[/color]
+[color=#93c47d]   Your own clan and kingdom are listed first.[/color]
+[color=#ffd966]   Click a portrait or banner to open its encyclopedia page. Close it, and the announcement comes back.[/color]
+[color=#93c47d]   Time is paused while the announcement is open. Close it with the button or Esc.[/color]
+[color=#ffd966]   Choose the sound of the notification.[/color]
+
+[color=#6fa8dc][size=3]People[/size][/color]
+[color=#ffd966]   Lords who died, with the cause (executed, fell in battle, old age, childbirth) and who executed them.[/color]
+[color=#93c47d]   The number of notables who died.[/color]
+[color=#ffd966]   Marriages, children born by clan and mother, and heroes who came of age.[/color]
+
+[color=#6fa8dc][size=3]Clans and kingdoms[/size][/color]
+[color=#ffd966]   Wars declared and peace treaties.[/color]
+[color=#93c47d]   Clans that joined, left, defected or rebelled.[/color]
+[color=#ffd966]   Kingdoms founded or destroyed.[/color]
+[color=#93c47d]   Wars and peace with rebel clans or minor factions can be hidden, and they are by default.[/color]
 
 [center][color=#6fa8dc][size=4]Additional languages included (no extra file needed)[/size][/color]
 Português (BR), 简体中文, 繁體中文, Deutsch, Français, Italiano, 日本語, 한국어, Polski, Русский, Español (LA), Türkçe
-简体中文 and 繁體中文 by [url=https://www.nexusmods.com/profile/Cartoonist57]Cartoonist57[/url], the others using copilot ai translation.
+简体中文 and 繁體中文 by [url=https://www.nexusmods.com/profile/Cartoonist57]Cartoonist57[/url], the others using AI translation.
 Want to translate or fix a translation? [color=#93c47d]You have the permission[/color].[/center]
 
 [color=#ffff00][size=4]Settings[/size][/color]
 [color=#6fa8dc]Main Settings[/color]
-[color=#ffd966]Popup Notification Sound[/color] - quest_start / quest_update / quest_finished / peace / war_declared, default [color=#93c47d]quest_start[/color]
-[color=#ffd966]Hide Minor Faction Wars[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Popup Notification Sound[/color] - quest_start / quest_update / quest_finished / peace / war_declared, default [color=#93c47d]quest_start[/color]
+[color=#ffd966]   Hide Minor Faction Wars[/color] - default [color=#6aa84f]on[/color]
 [color=#6fa8dc]Announcement Sections[/color]
-[color=#ffd966]Show Deaths[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Show Marriages[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Show Came Of Age[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Show Births[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Show Wars[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Show Peace Treaties[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Show Allegiance Changes[/color] - default [color=#6aa84f]on[/color]
-[color=#ffd966]Show Kingdoms Founded/Destroyed[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Show Deaths[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Show Marriages[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Show Came Of Age[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Show Births[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Show Wars[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Show Peace Treaties[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Show Allegiance Changes[/color] - default [color=#6aa84f]on[/color]
+[color=#ffd966]   Show Kingdoms Founded/Destroyed[/color] - default [color=#6aa84f]on[/color]
 [color=#6fa8dc]Technical settings[/color]
-[color=#ffd966]Logging for debugging[/color] - default [color=#e06666]off[/color]
+[color=#ffd966]   Logging for debugging[/color] - default [color=#e06666]off[/color]
 
-[color=#6fa8dc]With Mod Configuration Menu:[/color] change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
-[color=#6fa8dc]Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]WorldEventsAnnouncer[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read every time a campaign is started or loaded. If it is deleted or broken, the mod creates a new one with the default values.
+[color=#6fa8dc]   With Mod Configuration Menu:[/color] change them in game under [color=#ffd966]Options > Mod Options[/color]. Changes apply at once.
+[color=#6fa8dc]   Without Mod Configuration Menu:[/color] open [color=#ffd966]Modules[/color]\[color=#f1c232]WorldEventsAnnouncer[/color]\[color=#ffd966]ModConfiguration.xml[/color] in any text editor. The file is read every time a campaign is started or loaded. If it is deleted or broken, the mod creates a new one with the default values.
 
 [color=#ffff00][size=4]Game versions[/size][/color]
-[color=#93c47d]1.5.7[/color], [color=#93c47d]1.4.8[/color], [color=#93c47d]1.4.7[/color] in the same download. The mod picks the right files for your game by itself.
+[color=#93c47d]   1.5.7[/color]. For 1.4.8, use the last version for it under "Old files".
 
 [color=#ffff00][size=4]Compatibility[/size][/color]
-Can be added [color=#93c47d]anytime[/color]. To remove it, first open every season announcement waiting on the map, then save. Removing it from a save that still has one is not advised.
-Adds data to save game files.
-One small Harmony patch (adds the seasonal map notifications to the game); everything else uses campaign events.
+   Can be added [color=#93c47d]anytime[/color]. To remove it, [color=#e06666]first open every season announcement[/color] waiting on the map, then save. Removing it from a save that still has one is not advised.
+   Adds data to save game files.
+[color=#93c47d]   No Harmony patches[/color], uses only campaign events.
+[color=#93c47d]   Works together[/color] with other mods that add their own round map notifications.
 
 [color=#ffff00][size=4]Requirements[/size][/color]
-[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] - [color=#e06666]required[/color].
-[url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] - [color=#6aa84f]optional[/color], for changing the settings in game.
+[color=#6aa84f]   Optional: [/color][url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url], for changing the settings in game.
 
 [color=#ffff00][size=4]Installation[/size][/color]
-Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it.
-Advisable to use [color=#ffd966]7zip[/color] to extract archive.
-Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
-Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2006]Harmony[/url] (and [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url], if you use it) must be above it.
+   Updating? [color=#e06666]Delete the old mod folder first[/color], never overwrite it.
+   Advisable to use [color=#ffd966]7zip[/color] to extract archive.
+   Put it in [color=#ffd966]Mount & Blade II Bannerlord[/color]\[color=#f1c232]Modules[/color] folder.
+   Enable the mod in the launcher. [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/612]Mod Configuration Menu[/url] (if you use it) must be above it.
 
 [color=#ffff00][size=4]Found a problem?[/size][/color]
-Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
-Console commands: [color=#f1c232]wea.announcement_window[/color] opens the announcement for the current season so far, [color=#f1c232]wea.popup_current_season[/color] posts it as a map notification.
-Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]WorldEventsAnnouncer[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
+   Generate a crash report link using [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] mod. How to do that the mini guide is here: [url=http://bannerlordmodding.lt/guides/how_to_report_a_crash/]How To Report A Crash[/url]
+   Console commands: [color=#f1c232]wea.announcement_window[/color] opens the announcement for the current season so far, [color=#f1c232]wea.popup_current_season[/color] posts it as a map notification.
+   Turn on [color=#ffd966]Logging for debugging[/color] in [color=#ffd966]MCM[/color] settings or [color=#ffd966]ModConfiguration.xml[/color] in mod folder, [color=#f6b26b]repeat the problem[/color], then attach the file from [color=#ffd966]Modules[/color]\[color=#f1c232]WorldEventsAnnouncer[/color]\[color=#ffd966]logs[/color] to your [url=https://www.nexusmods.com/mountandblade2bannerlord/mods/2018]ButterLib[/url] crash report.
 
 [color=#a4c2f4]General Credits:[/color]
-[url=https://www.nexusmods.com/profile/Cartoonist57]Cartoonist57[/url] for the Simplified and Traditional Chinese translations.
-[url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url] who made extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
-[url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
-Mount & Blade Modding community [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
+   Thanks to [url=https://www.nexusmods.com/profile/Cartoonist57]Cartoonist57[/url] for the Simplified and Traditional Chinese translations.
+   Thanks to [url=https://next.nexusmods.com/profile/LesserScholar]Lesser Scholar[/url], who made the extensive [url=https://www.youtube.com/watch?v=tOziMRXJ7tM&list=PLzebdAxJeltRwfJ8jzsNolgHkRvLjoCRC]Artisan Workshop Mod Tutorial[/url].
+   Thanks to [url=https://next.nexusmods.com/profile/LitauenLitauen]LitauenLitauen[/url] for his priceless modding documentation at [url=http://bannerlordmodding.lt/]BannerlordModding.lt[/url].
+   Thanks to the Mount & Blade Modding community and its [url=https://discord.gg/TGpNRpXGQq]Discord Channel[/url].
 
 [color=#a4c2f4]Source On GitHub: [/color][url=https://github.com/tadastalalas/WorldEventsAnnouncer]https://github.com/tadastalalas/WorldEventsAnnouncer[/url]
 [color=#a4c2f4]Issues, Suggestions & Other Miscellaneous: [/color][url=https://discord.gg/NwS7yQgxvu]https://discord.gg/NwS7yQgxvu[/url]

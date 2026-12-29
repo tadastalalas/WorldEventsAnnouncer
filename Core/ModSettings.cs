@@ -1,7 +1,5 @@
 ﻿using System;
 using System.IO;
-using System.Reflection;
-using System.Runtime.CompilerServices;
 using System.Text;
 using System.Xml;
 using System.Xml.Linq;
@@ -14,47 +12,45 @@ namespace WorldEventsAnnouncer.Core;
 // The only place mod code reads settings from. MCM loaded -> MCM. MCM not loaded -> ModConfiguration.xml.
 internal static class ModSettings
 {
-    private const string McmAssemblyName = "MCMv5";
-
     private static ModConfiguration _xml = new();
     private static XmlSerializer? _serializer;
-    private static bool _useMcm;
+    private static McmBridge? _mcm;
 
-    internal static string NotificationSound => _useMcm ? McmNotificationSound() : _xml.MainSettings.NotificationSound;
+    internal static string NotificationSound => _mcm != null ? _mcm.NotificationSound() : _xml.MainSettings.NotificationSound;
 
-    internal static bool HideMinorFactionWars => _useMcm ? McmHideMinorFactionWars() : _xml.MainSettings.HideMinorFactionWars;
+    internal static bool HideMinorFactionWars => _mcm != null ? _mcm.HideMinorFactionWars() : _xml.MainSettings.HideMinorFactionWars;
 
-    internal static bool ShowDeaths => _useMcm ? McmShowDeaths() : _xml.AnnouncementSections.ShowDeaths;
+    internal static bool ShowDeaths => _mcm != null ? _mcm.ShowDeaths() : _xml.AnnouncementSections.ShowDeaths;
 
-    internal static bool ShowMarriages => _useMcm ? McmShowMarriages() : _xml.AnnouncementSections.ShowMarriages;
+    internal static bool ShowMarriages => _mcm != null ? _mcm.ShowMarriages() : _xml.AnnouncementSections.ShowMarriages;
 
-    internal static bool ShowComeOfAge => _useMcm ? McmShowComeOfAge() : _xml.AnnouncementSections.ShowComeOfAge;
+    internal static bool ShowComeOfAge => _mcm != null ? _mcm.ShowComeOfAge() : _xml.AnnouncementSections.ShowComeOfAge;
 
-    internal static bool ShowBirths => _useMcm ? McmShowBirths() : _xml.AnnouncementSections.ShowBirths;
+    internal static bool ShowBirths => _mcm != null ? _mcm.ShowBirths() : _xml.AnnouncementSections.ShowBirths;
 
-    internal static bool ShowWars => _useMcm ? McmShowWars() : _xml.AnnouncementSections.ShowWars;
+    internal static bool ShowWars => _mcm != null ? _mcm.ShowWars() : _xml.AnnouncementSections.ShowWars;
 
-    internal static bool ShowPeace => _useMcm ? McmShowPeace() : _xml.AnnouncementSections.ShowPeace;
+    internal static bool ShowPeace => _mcm != null ? _mcm.ShowPeace() : _xml.AnnouncementSections.ShowPeace;
 
-    internal static bool ShowDefections => _useMcm ? McmShowDefections() : _xml.AnnouncementSections.ShowDefections;
+    internal static bool ShowDefections => _mcm != null ? _mcm.ShowDefections() : _xml.AnnouncementSections.ShowDefections;
 
-    internal static bool ShowKingdoms => _useMcm ? McmShowKingdoms() : _xml.AnnouncementSections.ShowKingdoms;
+    internal static bool ShowKingdoms => _mcm != null ? _mcm.ShowKingdoms() : _xml.AnnouncementSections.ShowKingdoms;
 
-    internal static bool LoggingEnabled => _useMcm ? McmLoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
+    internal static bool LoggingEnabled => _mcm != null ? _mcm.LoggingEnabled() : _xml.TechnicalSettings.LoggingEnabled;
 
     private static XmlSerializer Serializer => _serializer ??= new XmlSerializer(typeof(ModConfiguration));
 
     // Called on every campaign start.
     internal static void Reload()
     {
-        _useMcm = false;
+        _mcm = null;
         _xml = new ModConfiguration();
 
-        if (IsMcmLoaded())
+        if (McmBridge.Current is { } mcm)
         {
-            if (McmHasSettings())
+            if (mcm.HasSettings())
             {
-                _useMcm = true;
+                _mcm = mcm;
                 return;
             }
 
@@ -63,55 +59,6 @@ internal static class ModSettings
 
         _xml = LoadFromFile();
     }
-
-    private static bool IsMcmLoaded()
-    {
-        Assembly[] assemblies = AppDomain.CurrentDomain.GetAssemblies();
-        for (int i = 0; i < assemblies.Length; i++)
-        {
-            if (assemblies[i].GetName().Name == McmAssemblyName) return true;
-        }
-
-        return false;
-    }
-
-    // Every method that touches MCMSettings must be NoInlining and may only be called when MCM is loaded.
-    // Otherwise the game tries to load MCM's classes and crashes when MCM is not installed.
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmHasSettings() => MCMSettings.Instance != null;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static string McmNotificationSound() => MCMSettings.Instance?.NotificationSound?.SelectedValue ?? ModConfiguration.NotificationSoundDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmHideMinorFactionWars() => MCMSettings.Instance?.HideMinorFactionWars ?? ModConfiguration.HideMinorFactionWarsDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmShowDeaths() => MCMSettings.Instance?.ShowDeaths ?? ModConfiguration.ShowDeathsDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmShowMarriages() => MCMSettings.Instance?.ShowMarriages ?? ModConfiguration.ShowMarriagesDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmShowComeOfAge() => MCMSettings.Instance?.ShowComeOfAge ?? ModConfiguration.ShowComeOfAgeDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmShowBirths() => MCMSettings.Instance?.ShowBirths ?? ModConfiguration.ShowBirthsDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmShowWars() => MCMSettings.Instance?.ShowWars ?? ModConfiguration.ShowWarsDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmShowPeace() => MCMSettings.Instance?.ShowPeace ?? ModConfiguration.ShowPeaceDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmShowDefections() => MCMSettings.Instance?.ShowDefections ?? ModConfiguration.ShowDefectionsDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmShowKingdoms() => MCMSettings.Instance?.ShowKingdoms ?? ModConfiguration.ShowKingdomsDefault;
-
-    [MethodImpl(MethodImplOptions.NoInlining)]
-    private static bool McmLoggingEnabled() => MCMSettings.Instance?.LoggingEnabled ?? ModConfiguration.LoggingEnabledDefault;
 
     private static ModConfiguration LoadFromFile()
     {

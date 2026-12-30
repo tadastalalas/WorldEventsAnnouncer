@@ -4,21 +4,21 @@
 		<tag language="简体中文" />
 	</tags>
 	<strings>
-		<string id="WEA_mcm_name" text="世界消息传报员设定" />
-		<string id="WEA_mcm_group_main" text="主要设定" />
+		<string id="WEA_mcm_name" text="世界消息传报员设置" />
+		<string id="WEA_mcm_group_main" text="主要设置" />
 		<string id="WEA_mcm_sound" text="弹出通知音效" />
-		<string id="WEA_mcm_sound_hint" text="选择季节地图通知弹出视窗播放的音效。[ 预设：event:/ui/notification/quest_start ]" />
+		<string id="WEA_mcm_sound_hint" text="选择季节地图通知弹出窗口播放的音效。[ 默认：event:/ui/notification/quest_start ]" />
 		<string id="WEA_mcm_group_sections" text="公告项目" />
 		<string id="WEA_mcm_show_deaths" text="显示死亡" />
-		<string id="WEA_mcm_show_deaths_hint" text="在季节公告中显示死亡项目。[ 预设：启用 ]" />
+		<string id="WEA_mcm_show_deaths_hint" text="在季节公告中显示死亡项目。[ 默认：启用 ]" />
 		<string id="WEA_mcm_show_marriages" text="显示婚姻" />
-		<string id="WEA_mcm_show_marriages_hint" text="在季节公告中显示婚姻项目。[ 预设：启用 ]" />
+		<string id="WEA_mcm_show_marriages_hint" text="在季节公告中显示婚姻项目。[ 默认：启用 ]" />
 		<string id="WEA_mcm_show_comeofage" text="显示成年" />
-		<string id="WEA_mcm_show_comeofage_hint" text="在季节公告中显示成年项目。[ 预设：启用 ]" />
+		<string id="WEA_mcm_show_comeofage_hint" text="在季节公告中显示成年项目。[ 默认：启用 ]" />
 		<string id="WEA_mcm_show_births" text="显示出生" />
-		<string id="WEA_mcm_show_births_hint" text="在季节公告中显示出生项目。[ 预设：启用 ]" />
+		<string id="WEA_mcm_show_births_hint" text="在季节公告中显示出生项目。[ 默认：启用 ]" />
 		<string id="WEA_mcm_show_wars" text="显示战争" />
-		<string id="WEA_mcm_show_wars_hint" text="在季节公告中显示宣战项目。[ 预设：启用 ]" />
+		<string id="WEA_mcm_show_wars_hint" text="在季节公告中显示宣战项目。[ 默认：启用 ]" />
 		<string id="WEA_notif_spring" text="春季公告！" />
 		<string id="WEA_notif_summer" text="夏季公告！" />
 		<string id="WEA_notif_autumn" text="秋季公告！" />
@@ -49,13 +49,13 @@
 		<string id="WEA_cause_other" text="去世" />
 		<string id="WEA_close" text="关闭" />
 		<string id="WEA_mcm_hide_minor_wars" text="隐藏小型派系战争" />
-		<string id="WEA_mcm_hide_minor_wars_hint" text="隐藏涉及叛乱家族或小型派系的战争与议和项目。[ 预设：启用 ]" />
+		<string id="WEA_mcm_hide_minor_wars_hint" text="隐藏涉及叛乱家族或小型派系的战争与议和项目。[ 默认：启用 ]" />
 		<string id="WEA_mcm_show_peace" text="显示议和条约" />
-		<string id="WEA_mcm_show_peace_hint" text="在季节公告中显示议和条约项目。[ 预设：启用 ]" />
+		<string id="WEA_mcm_show_peace_hint" text="在季节公告中显示议和条约项目。[ 默认：启用 ]" />
 		<string id="WEA_mcm_show_defections" text="显示效忠变动" />
-		<string id="WEA_mcm_show_defections_hint" text="显示加入、脱离、投靠或叛乱的家族。[ 预设：启用 ]" />
+		<string id="WEA_mcm_show_defections_hint" text="显示加入、脱离、投靠或叛乱的家族。[ 默认：启用 ]" />
 		<string id="WEA_mcm_show_kingdoms" text="显示王国建立／灭亡" />
-		<string id="WEA_mcm_show_kingdoms_hint" text="显示新建立或已灭亡的王国。[ 预设：启用 ]" />
+		<string id="WEA_mcm_show_kingdoms_hint" text="显示新建立或已灭亡的王国。[ 默认：启用 ]" />
 		<string id="WEA_popup_subtitle" text="{YEAR}年，{SEASON}结束" />
 		<string id="WEA_hdr_peace" text="议和条约：{COUNT}" />
 		<string id="WEA_hdr_defections" text="家族变更效忠：{COUNT}" />
@@ -72,8 +72,8 @@
 		<string id="WEA_kingdom_created" text="建立" />
 		<string id="WEA_kingdom_destroyed" text="灭亡" />
 		<string id="WEA_ruled_by" text="由{NAME}统治" />
-		<string id="WEA_k3TzQ8v" text="技术设定" />
-		<string id="WEA_Rm4xP2d" text="除错日志" />
-		<string id="WEA_bN7wYc5" text="除错日志（仅限英文）。[ 预设：停用 ]" />
+		<string id="WEA_k3TzQ8v" text="技术设置" />
+		<string id="WEA_Rm4xP2d" text="调试日志" />
+		<string id="WEA_bN7wYc5" text="调试日志（仅限英文）。[ 默认：禁用 ]" />
 	</strings>
 </base>
